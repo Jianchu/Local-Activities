@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-11-27T15:05:30-07:00",
+  "updatedAt": "2026-11-28T14:01:20-07:00",
   "timezone": "America/Vancouver",
   "sources": {
     "Surrey": {
-      "updatedAt": "2026-11-27T15:05:30-07:00",
+      "updatedAt": "2026-11-28T14:01:20-07:00",
       "status": "ok",
-      "count": 111
+      "count": 108
     },
     "Richmond": {
-      "updatedAt": "2026-11-27T15:05:30-07:00",
+      "updatedAt": "2026-11-28T14:01:20-07:00",
       "status": "ok",
       "count": 18
     }
@@ -43,70 +43,6 @@
       "description": "Free Gavel Club trial sessions for ages 8-18 years to build confidence, public speaking, communication and leadership skills through fun activities. Come check out the U+ Gavel Club with our free trial sessions. This is a great chance to get a feel for what the club is all about and see if public speaking is your thing. We'll be meeting in person at 8171 Cook Rd, our Richmond Office on November 21. We'll also be meeting in person at Cambie Community Centre on November 28. The following times and age groups are available for each week: Ages 8-12yrs: 3:00-4:00pm Ages 13-18yrs: 4:00-5:00pm It's a friendly, no-pressure environment to jump in and try out some speaking activities. Whether you're curious or ready to jump in, this trial session is the perfect way to start. Hope to see you there. Learn more at: https://www.upluscommunity.org/gavel-club-free-trials If you have any questions, you can email us at tm@upluseducation.ca or call us at 647-616-0159. More Information This event is for Child (Ages 6-12) & Youth (Ages 13-18) This is an accessible site. Free",
       "category": "Learn & create",
       "sourceCategories": "Meetings / Conventions / Lectures / Workshops Workshops",
-      "price": "Free",
-      "isFree": true
-    },
-    {
-      "id": "35cf3c5a4cc993da",
-      "city": "Surrey",
-      "title": "Robin Hood: The Panto",
-      "url": "https://www.surrey.ca/news-events/events/robin-hood-panto",
-      "dateLabel": "November 27, 2026 - December 6, 2026",
-      "startDate": "2026-11-27",
-      "endDate": "2026-12-06",
-      "time": "Time not published — check event link",
-      "location": "Main Stage at the Surrey Arts Centre; 13750 88 Ave, Surrey, BC",
-      "description": "The evil Sheriff of Nottingham has taxed and taunted the villagers till they have nothing left. Thank goodness Robin Hood and his Merry Men are able to steal some of their belongings back. But the Sheriff and his wicked henchmen have hatched a plot to capture Robin at an archery contest. And to top it all off, the Sheriff has fallen for Maid Marian, Robin's true love. Will Robin be able to foil the Sheriff's plan and rescue Marian? Come see FVMT's panto, Robin Hood! at the Surrey Arts Centre to find out! Get Tickets Show dates and times Date Time November 27, 2026 7:30-9:45pm November 28, 2026 2:30-4:45pm November 29, 2026 2:30-4:45pm December 3, 2026 7:30-9:45pm December 4, 2026 7:30-9:45pm December 5, 2026 2:30-4:45pm 7:30-9:45pm December 6, 2026 2:30-4:45pm",
-      "category": "Community & festivals",
-      "sourceCategories": "Newton Community-Hosted",
-      "price": "Adults: $35 Children (ages 12 and under): $25 Seniors (ages 60+): $30",
-      "isFree": false
-    },
-    {
-      "id": "c429f2dece1c7be6",
-      "city": "Surrey",
-      "title": "The Clayton Coffee House",
-      "url": "https://www.surrey.ca/news-events/events/clayton-coffee-house",
-      "dateLabel": "November 27, 2026",
-      "startDate": "2026-11-27",
-      "endDate": "2026-11-27",
-      "time": "6:00pm - 7:30pm",
-      "location": "Performing Arts Studio at Clayton Community Centre, 7155 187a St, Surrey, BC",
-      "description": "Frequently asked questions How do I sign up? The Coffee House has now moved to a first-come, first-served format. When you arrive, please add your name to an available spot on the sign-up sheet. Performers will be scheduled in the order they sign up. Please note, spots are limited. How long do I have to perform? To give as many people as possible the opportunity to perform, please keep your set to 5 minutes or less. How does the audio work? You can bring any device that has your audio or tracks but the device needs to have a headphone jack output. We will not be providing any backline. Should I bring an instrument? We will be able to connect two instruments with a 1/4 inch or xlr input. You can bring your own guitar and amp. There will be a piano and mics available onsite. Do I have to sing? No. The Coffee House is a welcoming space for all kinds of performances and creative expression. Whether you’d like to share a poem, read a piece of writing, sing a song, perform a scene, play an instrument, or showcase something else you’ve been working on, we’d love to see you there. Do I need to be a professional? Not at all! This event is just for fun and it’s open to everyone in the community and for all ages. Come out to perform a watch and see the community creativity come alive! We look forward to seeing you at the next Coffee House November 27! Come out and cheer on local artists at these all-ages, drop-in events. This event is organized by Surrey Civic Theatres .",
-      "category": "Arts & culture",
-      "sourceCategories": "Arts & Culture Community Art Music",
-      "price": "Free",
-      "isFree": true
-    },
-    {
-      "id": "a00c5159e38895a4",
-      "city": "Surrey",
-      "title": "Welcome Winter Skating at Civic Plaza",
-      "url": "https://www.surrey.ca/news-events/events/welcome-winter-skating-civic-plaza",
-      "dateLabel": "November 27, 2026",
-      "startDate": "2026-11-27",
-      "endDate": "2026-11-27",
-      "time": "3:30pm - 8:00pm",
-      "location": "Surrey Civic Plaza, 13450 104 Ave, Surrey, BC",
-      "description": "Skating at Civic Plaza is in full swing! Be part of the winter fun and bring your skates to enjoy free outdoor skating under the covered ice rink, or rent skates for $5 a pair. Enjoy a bright, festive atmosphere, free activities and live music. Relax and warm up with drinks and snacks for purchase from the on-site cafe. This weekend’s highlights Friday, November 27, 3:30-8:00pm Royal Express Train Giant Dancing Polar Bear Live music: DJ and holiday classics covers The first 500 visitors will receive free hot chocolate from the on-site café Saturday, November 28. 5:30-8:00pm Live music: DJ A-Slam Facepainting",
-      "category": "Sports & wellness",
-      "sourceCategories": "Whalley and City Centre Civic Plaza Recreation",
-      "price": "Free",
-      "isFree": true
-    },
-    {
-      "id": "2240938bf1812dee",
-      "city": "Surrey",
-      "title": "WinterFest at MOS",
-      "url": "https://www.surrey.ca/arts-culture/museum-of-surrey/whats-on/winterfest-mos",
-      "dateLabel": "November 27, 2026 - December 20, 2026",
-      "startDate": "2026-11-27",
-      "endDate": "2026-12-20",
-      "time": "Time not published — check event link",
-      "location": "17710 56a Ave, Surrey, BC",
-      "description": "Celebrate the magic of the holiday season at WinterFest at Museum of Surrey! Bring your family and friends for festive fun, creative activities and special experiences that bring our community together. From holiday traditions and Indigenous programming to hands-on crafts and sensory-friendly experiences, there are plenty of ways to make meaningful memories this season. Explore the WinterFest events November 21 – Christmas Tree Fest Get into the holiday spirit at Christmas Tree Fest! Vote for your favourite Christmas tree and enter for a chance to win a holiday prize. Participating businesses Auxiliary for BC Children’s Hospital Balance Real Estate Group Carol-Ann Photography Clover Hills Dental Clover Towing Cloverdale BIA Cloverdale District Chamber of Commerce Heritage Smiles Dental Historic Stewart Farm Honeybee Centre Katronis Real Estate Kwantlen Polytechnic University Naked Cake Company Nature and Nurture Academy Pillarstone Skin & Co Roots & Wings Montessori Preschool Sources: Life Skills Centre Splitz Gymnastics stɑl̓əw̓ Arts and Cultural Society Surrey Archives Surrey Association of Community Living Thrive Greenery and Gifts Turkey's Party Makers White Rock Gymnastics Athletics Society November 29 – Sensory Santa Meet Santa in a calm, sensory-friendly environment designed for neurodiverse children and their families. Enjoy a more comfortable and inclusive holiday experience together. December 5 – stɑl’əw̓ Craft Fair Celebrate Indigenous creativity and culture through Indigenous programming, and browse the artisan market for unique, handcrafted treasures. December 12 – Merry Makers Get creative with holiday crafts, search for Santa and his elves, and explore fun, hands-on STEAM activities for the whole family. Whether you're starting a new holiday tradition, discovering local artistry or enjoying creative activities with the kids, WinterFest offers something special for everyone. Make Museum of Surrey part of your holiday plans and celebrate the season with us! Thank you to our media sponsor Bell Media.",
-      "category": "Arts & culture",
-      "sourceCategories": "Cloverdale Children Festivals Museum of Surrey",
       "price": "Free",
       "isFree": true
     },
@@ -159,22 +95,6 @@
       "isFree": false
     },
     {
-      "id": "ff4db13b0a7c337d",
-      "city": "Surrey",
-      "title": "Community Repair Cafe",
-      "url": "https://www.surrey.ca/news-events/events/community-repair-cafe",
-      "dateLabel": "November 28, 2026",
-      "startDate": "2026-11-28",
-      "endDate": "2026-11-28",
-      "time": "10:00am - 2:00pm",
-      "location": "South Surrey Recreation Centre, 14601 20 Ave, Surrey, BC",
-      "description": "A Repair Cafe is a free community event where skilled volunteer fixers help you repair your broken items so they don’t end up in the landfill. Bring your bicycle, clothing/textiles, computers, electronics or small appliances and together, we’ll do our best to get them working again. This event is hosted by SPEC (The Society Promoting Environmental Conservation) in partnership with the City of Surrey.",
-      "category": "Community & festivals",
-      "sourceCategories": "South Surrey Community-Hosted",
-      "price": "Free",
-      "isFree": true
-    },
-    {
       "id": "95871c3591043fbb",
       "city": "Surrey",
       "title": "Indigenous Christmas Market",
@@ -207,20 +127,20 @@
       "isFree": false
     },
     {
-      "id": "f14402b5f0ca77e5",
+      "id": "39ce2ea62baf3923",
       "city": "Surrey",
-      "title": "North Surrey Secondary's 3rd Annual Holiday Market",
-      "url": "https://www.surrey.ca/news-events/events/north-surrey-secondarys-3rd-annual-holiday-market",
-      "dateLabel": "November 28, 2026",
+      "title": "Robin Hood: The Panto",
+      "url": "https://www.surrey.ca/news-events/events/robin-hood-panto",
+      "dateLabel": "November 28, 2026 - December 6, 2026",
       "startDate": "2026-11-28",
-      "endDate": "2026-11-28",
-      "time": "10:00am - 2:00pm",
-      "location": "15945 96 Ave, Surrey, BC",
-      "description": "Celebrate the season at North Surrey Secondary’s 3rd Annual Holiday Market! Enjoy a festive day filled with local shopping, holiday treats and family-friendly activities, all while supporting local families in need. Browse unique gifts and handmade crafts, enjoy delicious holiday treats and take part in activities for all ages. Kids can get creative with crafts and face painting, and families can capture a festive memory at the holiday photo booth. Come together with the community, find something special for the holidays and help make the season brighter for local families.",
+      "endDate": "2026-12-06",
+      "time": "Time not published — check event link",
+      "location": "Main Stage at the Surrey Arts Centre; 13750 88 Ave, Surrey, BC",
+      "description": "The evil Sheriff of Nottingham has taxed and taunted the villagers till they have nothing left. Thank goodness Robin Hood and his Merry Men are able to steal some of their belongings back. But the Sheriff and his wicked henchmen have hatched a plot to capture Robin at an archery contest. And to top it all off, the Sheriff has fallen for Maid Marian, Robin's true love. Will Robin be able to foil the Sheriff's plan and rescue Marian? Come see FVMT's panto, Robin Hood! at the Surrey Arts Centre to find out! Get Tickets Show dates and times Date Time November 27, 2026 7:30-9:45pm November 28, 2026 2:30-4:45pm November 29, 2026 2:30-4:45pm December 3, 2026 7:30-9:45pm December 4, 2026 7:30-9:45pm December 5, 2026 2:30-4:45pm 7:30-9:45pm December 6, 2026 2:30-4:45pm",
       "category": "Community & festivals",
-      "sourceCategories": "Fleetwood Community-Hosted",
-      "price": "Free - toy donations to the Surrey Christmas Bureau are encouraged.",
-      "isFree": true
+      "sourceCategories": "Newton Community-Hosted",
+      "price": "Adults: $35 Children (ages 12 and under): $25 Seniors (ages 60+): $30",
+      "isFree": false
     },
     {
       "id": "ab9ac5a6c987a353",
@@ -267,6 +187,22 @@
       "description": "Skating at Civic Plaza is in full swing! Be part of the winter fun and bring your skates to enjoy free outdoor skating under the covered ice rink, or rent skates for $5 a pair. Enjoy a bright, festive atmosphere, free activities and live music. Relax and warm up with drinks and snacks for purchase from the on-site cafe. This weekend’s highlights Friday, November 27, 3:30-8:00pm Royal Express Train Giant Dancing Polar Bear Live music: DJ and holiday classics covers The first 500 visitors will receive free hot chocolate from the on-site café Saturday, November 28. 5:30-8:00pm Live music: DJ A-Slam Facepainting",
       "category": "Sports & wellness",
       "sourceCategories": "Whalley and City Centre Civic Plaza Recreation",
+      "price": "Free",
+      "isFree": true
+    },
+    {
+      "id": "9254b150059249c1",
+      "city": "Surrey",
+      "title": "WinterFest at MOS",
+      "url": "https://www.surrey.ca/arts-culture/museum-of-surrey/whats-on/winterfest-mos",
+      "dateLabel": "November 28, 2026 - December 20, 2026",
+      "startDate": "2026-11-28",
+      "endDate": "2026-12-20",
+      "time": "Time not published — check event link",
+      "location": "17710 56a Ave, Surrey, BC",
+      "description": "Celebrate the magic of the holiday season at WinterFest at Museum of Surrey! Bring your family and friends for festive fun, creative activities and special experiences that bring our community together. From holiday traditions and Indigenous programming to hands-on crafts and sensory-friendly experiences, there are plenty of ways to make meaningful memories this season. Explore the WinterFest events November 21 – Christmas Tree Fest Get into the holiday spirit at Christmas Tree Fest! Vote for your favourite Christmas tree and enter for a chance to win a holiday prize. Participating businesses Auxiliary for BC Children’s Hospital Balance Real Estate Group Carol-Ann Photography Clover Hills Dental Clover Towing Cloverdale BIA Cloverdale District Chamber of Commerce Heritage Smiles Dental Historic Stewart Farm Honeybee Centre Katronis Real Estate Kwantlen Polytechnic University Naked Cake Company Nature and Nurture Academy Pillarstone Skin & Co Roots & Wings Montessori Preschool Sources: Life Skills Centre Splitz Gymnastics stɑl̓əw̓ Arts and Cultural Society Surrey Archives Surrey Association of Community Living Thrive Greenery and Gifts Turkey's Party Makers White Rock Gymnastics Athletics Society November 29 – Sensory Santa Meet Santa in a calm, sensory-friendly environment designed for neurodiverse children and their families. Enjoy a more comfortable and inclusive holiday experience together. December 5 – stɑl’əw̓ Craft Fair Celebrate Indigenous creativity and culture through Indigenous programming, and browse the artisan market for unique, handcrafted treasures. December 12 – Merry Makers Get creative with holiday crafts, search for Santa and his elves, and explore fun, hands-on STEAM activities for the whole family. Whether you're starting a new holiday tradition, discovering local artistry or enjoying creative activities with the kids, WinterFest offers something special for everyone. Make Museum of Surrey part of your holiday plans and celebrate the season with us! Thank you to our media sponsor Bell Media.",
+      "category": "Arts & culture",
+      "sourceCategories": "Cloverdale Children Festivals Museum of Surrey",
       "price": "Free",
       "isFree": true
     },
