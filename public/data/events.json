@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-11-30T20:57:00-07:00",
+  "updatedAt": "2026-12-02T04:51:46-07:00",
   "timezone": "America/Vancouver",
   "sources": {
     "Surrey": {
-      "updatedAt": "2026-11-30T20:57:00-07:00",
+      "updatedAt": "2026-12-02T04:51:46-07:00",
       "status": "ok",
-      "count": 97
+      "count": 95
     },
     "Richmond": {
-      "updatedAt": "2026-11-30T20:57:00-07:00",
+      "updatedAt": "2026-12-02T04:51:46-07:00",
       "status": "ok",
-      "count": 15
+      "count": 16
     }
   },
   "events": [
@@ -31,52 +31,20 @@
       "isFree": true
     },
     {
-      "id": "12ad3f7f6186434d",
-      "city": "Surrey",
-      "title": "Robin Hood: The Panto",
-      "url": "https://www.surrey.ca/news-events/events/robin-hood-panto",
-      "dateLabel": "November 30, 2026 - December 6, 2026",
-      "startDate": "2026-11-30",
-      "endDate": "2026-12-06",
-      "time": "Time not published — check event link",
-      "location": "Main Stage at the Surrey Arts Centre; 13750 88 Ave, Surrey, BC",
-      "description": "The evil Sheriff of Nottingham has taxed and taunted the villagers till they have nothing left. Thank goodness Robin Hood and his Merry Men are able to steal some of their belongings back. But the Sheriff and his wicked henchmen have hatched a plot to capture Robin at an archery contest. And to top it all off, the Sheriff has fallen for Maid Marian, Robin's true love. Will Robin be able to foil the Sheriff's plan and rescue Marian? Come see FVMT's panto, Robin Hood! at the Surrey Arts Centre to find out! Get Tickets Show dates and times Date Time November 27, 2026 7:30-9:45pm November 28, 2026 2:30-4:45pm November 29, 2026 2:30-4:45pm December 3, 2026 7:30-9:45pm December 4, 2026 7:30-9:45pm December 5, 2026 2:30-4:45pm 7:30-9:45pm December 6, 2026 2:30-4:45pm",
-      "category": "Community & festivals",
-      "sourceCategories": "Newton Community-Hosted",
-      "price": "Adults: $35 Children (ages 12 and under): $25 Seniors (ages 60+): $30",
-      "isFree": false
-    },
-    {
-      "id": "4cab7313da8df9fb",
-      "city": "Surrey",
-      "title": "WinterFest at MOS",
-      "url": "https://www.surrey.ca/arts-culture/museum-of-surrey/whats-on/winterfest-mos",
-      "dateLabel": "November 30, 2026 - December 20, 2026",
-      "startDate": "2026-11-30",
-      "endDate": "2026-12-20",
-      "time": "Time not published — check event link",
-      "location": "17710 56a Ave, Surrey, BC",
-      "description": "Celebrate the magic of the holiday season at WinterFest at Museum of Surrey! Bring your family and friends for festive fun, creative activities and special experiences that bring our community together. From holiday traditions and Indigenous programming to hands-on crafts and sensory-friendly experiences, there are plenty of ways to make meaningful memories this season. Explore the WinterFest events November 21 – Christmas Tree Fest Get into the holiday spirit at Christmas Tree Fest! Vote for your favourite Christmas tree and enter for a chance to win a holiday prize. Participating businesses Auxiliary for BC Children’s Hospital Balance Real Estate Group Carol-Ann Photography Clover Hills Dental Clover Towing Cloverdale BIA Cloverdale District Chamber of Commerce Heritage Smiles Dental Historic Stewart Farm Honeybee Centre Katronis Real Estate Kwantlen Polytechnic University Naked Cake Company Nature and Nurture Academy Pillarstone Skin & Co Roots & Wings Montessori Preschool Sources: Life Skills Centre Splitz Gymnastics stɑl̓əw̓ Arts and Cultural Society Surrey Archives Surrey Association of Community Living Thrive Greenery and Gifts Turkey's Party Makers White Rock Gymnastics Athletics Society November 29 – Sensory Santa Meet Santa in a calm, sensory-friendly environment designed for neurodiverse children and their families. Enjoy a more comfortable and inclusive holiday experience together. December 5 – stɑl’əw̓ Craft Fair Celebrate Indigenous creativity and culture through Indigenous programming, and browse the artisan market for unique, handcrafted treasures. December 12 – Merry Makers Get creative with holiday crafts, search for Santa and his elves, and explore fun, hands-on STEAM activities for the whole family. Whether you're starting a new holiday tradition, discovering local artistry or enjoying creative activities with the kids, WinterFest offers something special for everyone. Make Museum of Surrey part of your holiday plans and celebrate the season with us! Thank you to our media sponsor Bell Media.",
-      "category": "Arts & culture",
-      "sourceCategories": "Cloverdale Children Festivals Museum of Surrey",
-      "price": "Free",
-      "isFree": true
-    },
-    {
-      "id": "50fd49b0214bee98",
+      "id": "a24354133069554c",
       "city": "Richmond",
-      "title": "Disability Voices 2026: Film Screening and Director Q&A: A Place Where I Belong",
-      "url": "https://www.richmond.ca/culture/calendar/search/Event.aspx?EventID=19172",
-      "dateLabel": "Tuesday, Dec 01, 2026",
+      "title": "Holiday Magic Takes Over Lansdowne Centre This Season!",
+      "url": "https://www.richmond.ca/culture/calendar/search/Event.aspx?EventID=19202",
+      "dateLabel": "Tuesday, Dec 01, 2026 - Sunday, Dec 27, 2026",
       "startDate": "2026-12-01",
-      "endDate": "2026-12-01",
-      "time": "6:30- 8:30pm (doors open at 6:00pm)",
-      "location": "100 - 7700 Minoru Gate",
-      "description": "This event is part of the \"Disability Voices: Art, Story and Belonging\" event series, in recognition of International Day of Persons with Disabilities. For more information on this event and others, visit richmond.ca/DisabilityVoices. Join in this screening and discussion of A Place Where I Belong, a documentary following six 2SLGBTQIA+ people with intellectual and/or developmental disabilities as they pursue visibility, love and freedom. Stay after the film for a moderated discussion with the director and two cast members. More Information This event is for Youth (Ages 13-18), Adult (Ages 18+) & 55+ (Ages 55 and over) This is an accessible site. This event is free.",
-      "category": "Arts & culture",
-      "sourceCategories": "Culture & Heritage Events Film",
-      "price": "Free",
-      "isFree": true
+      "endDate": "2026-12-27",
+      "time": "10:00am-5:00pm",
+      "location": "5300 No. 3 Rd",
+      "description": "Santa sightings? Check! Holiday train rides? Check! Christmas shopping and festive fun? Double check! Ho Ho Ho! Holiday magic is taking over Richmond. Santa is coming to Lansdowne Centre, and he's bringing plenty of festive fun with him. From holiday train rides and unique Christmas gifts to live music and Santa photos, there’s something for everyone. Starting November 21, Lansdowne Centre is your destination for making merry memories all season long. Photos with Santa | Nov 21-Dec 24 (Centre Court | Wednesdays to Sundays). Santa Claus is coming to Lansdowne Centre! Bring your little ones to share their Christmas wishes and capture picture-perfect holiday memories with Santa. Book your Santa photos online: gigglebooth.ca/lansdowne/ Santa’s Toy Chest | Nov 21-Dec 24 (Centre Court). Give a little joy this holiday season. Drop off new, unwrapped toys at Santa’s Toy Chest and help make Christmas brighter for local children. All donations support the Richmond Christmas Fund, spreading kindness and holiday cheer throughout the community. Holiday Market | Nov 21-Dec 26 (Kiosk Court | Saturdays & Sundays, 10:00am-5:00pm). Looking for a Christmas gift? Operated by Where's the Pop-Up, Lansdowne Centre’s Holiday Market Features local makers, unique gifts and seasonal treats. Lansdowne Centre’s Holiday Market offers shoppers an opportunity to discover thoughtful Christmas gifts while supporting local businesses and enjoying the festive atmosphere. Holiday Concert Series| Dec 1-20 (Kiosk Court | Various dates and times). Enjoy a little live music while you shop. Lansdowne Centre’s Holiday Concert Series brings local youth orchestras, school bands and other performers to the mall throughout December. Catch performances by the Richmond Youth Philharmonic Orchestra, local school bands and more as they fill the centre with holiday cheer. Holiday Train | Nov 21-Dec 27 (Kiosk Court | Wednesdays to Sundays). All aboard the holiday express. Take the kids on a festive train ride and enjoy a little holiday magic along the way. It's a fun-filled adventure little ones won’t want to miss. Tickets: $5 per ride or $20 for 6 rides. Make Lansdowne Centre part of your holiday tradition. Whether you’re shopping for gifts, visiting Santa, catching a live performance or enjoying a festive train ride, there's plenty to enjoy this season. For more details, visit: lansdowne-centre.com/events/ More Information This event is for All Ages. This is an accessible site. lansdowne-centre.com/events/",
+      "category": "Community & festivals",
+      "sourceCategories": "Christmas Events Festival",
+      "price": "",
+      "isFree": false
     },
     {
       "id": "6213698e62c06e2a",
@@ -205,22 +173,6 @@
       "sourceCategories": "Culture & Heritage Events Literary / Library",
       "price": "Free",
       "isFree": true
-    },
-    {
-      "id": "ce0d6acb4c8d097b",
-      "city": "Surrey",
-      "title": "Beaded Ornament Workshop",
-      "url": "https://www.surrey.ca/news-events/events/beaded-ornament-workshop",
-      "dateLabel": "December 5, 2026",
-      "startDate": "2026-12-05",
-      "endDate": "2026-12-05",
-      "time": "10:00am - 2:00pm",
-      "location": "Totest Aleng: Indigenous Learning House, 13723 Crescent Road, Surrey",
-      "description": "Make a custom decoration Join Sheila Lowe at Totest Aleng to create a beaded Christmas tree ornament. Learn new techniques in a welcoming, hands-on workshop—perfect for beginners who enjoy detailed, delicate, collaborative craft making environment. For ages 12+. About the instructor Whether it be painting, creative writing, drum making or traditional materials creations, Sheila is influenced by her life, her Metis culture and her own indigeneity. Register online or by phone at 504-501-5100 . “As you learn, you grow and change with emotions just as colours change through the seasons.” -Sheila Lowe",
-      "category": "Arts & culture",
-      "sourceCategories": "South Surrey Arts & Culture Heritage Totest Aleng",
-      "price": "$32.10 per person",
-      "isFree": false
     },
     {
       "id": "9b95974cc4eb109c",
@@ -685,6 +637,22 @@
       "sourceCategories": "Parks & Environment",
       "price": "Drop-in",
       "isFree": false
+    },
+    {
+      "id": "55b632ae41ae825e",
+      "city": "Richmond",
+      "title": "Steveston Santa Claus Parade",
+      "url": "https://www.richmond.ca/culture/calendar/search/Event.aspx?EventID=19201",
+      "dateLabel": "Saturday, Dec 12, 2026",
+      "startDate": "2026-12-12",
+      "endDate": "2026-12-12",
+      "time": "6:00pm - 7:00pm",
+      "location": "Location not published — check event link",
+      "description": "54th Annual Steveston Santa Claus Parade Saturday, December 12, 2026 | 6:00 PM | Steveston Village Get ready for a magical evening of Christmas cheer as the 54th Annual Steveston Santa Claus Parade returns to the heart of historic Steveston Village! Proudly presented by the Richmond Firefighters Association – IAFF Local 1286 and Steveston Sound & Stage, this beloved community tradition brings together families, friends, and neighbours for an unforgettable celebration of the holiday season. Experience the Magic of Christmas! Watch the streets of Steveston come alive with beautifully decorated floats, dazzling Christmas lights, festive music, community groups, and plenty of holiday excitement! And of course, no Christmas parade would be complete without a special appearance by Santa Claus himself! Parade Route The festivities begin at 6:00 PM, with the parade starting at 4th Avenue and Regent Street, travelling south along 4th Avenue and finishing at the Steveston Harbour Authority parking lot at 4th Avenue and Chatham Street. Find your favourite spot along the route, bundle up, and enjoy the sights and sounds of Christmas in Steveston! Supporting the Richmond Food Bank This year's parade proudly benefits the Richmond Food Bank, helping spread the spirit of generosity and supporting local families during the holiday season. A Steveston Christmas Tradition! For generations, the Steveston Santa Claus Parade has brought our community together to celebrate the joy, kindness, and magic of Christmas. Bring your family, invite your friends, and join us for a wonderful evening as we light up the streets of Steveston with holiday spirit! More Information This event is for All Ages. This is an accessible site. This event is free.",
+      "category": "Community & festivals",
+      "sourceCategories": "Christmas Events Parades",
+      "price": "Free",
+      "isFree": true
     },
     {
       "id": "3fd39a6a8596eee4",
@@ -1451,6 +1419,22 @@
       "description": "In partnership with Rungh magazine, learn how to create and edit entries on the world’s largest encyclopedia. Pre-researched artists and artworks in the Gallery’s permanent collection will be available or come with artists in mind. No prior knowledge is required.",
       "category": "Arts & culture",
       "sourceCategories": "Whalley and City Centre Arts & Culture Seniors Surrey Art Gallery Youth",
+      "price": "Free",
+      "isFree": true
+    },
+    {
+      "id": "16e6b88c22917725",
+      "city": "Surrey",
+      "title": "Surrey Steps Up",
+      "url": "https://www.surrey.ca/news-events/events/surrey-steps",
+      "dateLabel": "March 12, 2027",
+      "startDate": "2027-03-12",
+      "endDate": "2027-03-12",
+      "time": "5:00pm - 9:00pm",
+      "location": "Surrey City Hall, 13450 104 Ave, Surrey, BC V3T 1V8",
+      "description": "Surrey Steps Up is an annual event that highlights the positive impact youth have across the city. Join us in celebrating the amazing young people who are transforming our schools and communities through good deeds, community projects, creating art and more. During this showcase, youth groups who have 'stepped up' will be able to share their inspiring stories and accomplishments in their communities. Come and enjoy: Interactive booths Youth-led presentations Live performances Fun activities Food And much more! Booth registration coming soon. Accommodations for Ramadan A prayer room will be available. We will be serving food after sunset to support those observing. Accessibility A sensory room will be available as a quiet, low‑stimulation space for anyone needing a break from the activity. Accessible washrooms are available on-site. New to attending events? Check out this helpful video: How to Attend a Community Event in Surrey If you have any questions or require additional support to make your visit more comfortable, please reach out to [email protected] . This event is proudly presented in partnership with the City of Surrey, Surrey School District, and Surrey Police Service. Sponsored by: Interested in sponsoring or partnering? Reach out to us at [email protected] .",
+      "category": "Community & festivals",
+      "sourceCategories": "Whalley and City Centre Youth",
       "price": "Free",
       "isFree": true
     },
