@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-02T04:51:46-07:00",
+  "updatedAt": "2026-12-03T08:55:45-07:00",
   "timezone": "America/Vancouver",
   "sources": {
     "Surrey": {
-      "updatedAt": "2026-12-02T04:51:46-07:00",
+      "updatedAt": "2026-12-03T08:55:45-07:00",
       "status": "ok",
-      "count": 95
+      "count": 98
     },
     "Richmond": {
-      "updatedAt": "2026-12-02T04:51:46-07:00",
+      "updatedAt": "2026-12-03T08:55:45-07:00",
       "status": "ok",
       "count": 16
     }
@@ -79,6 +79,22 @@
       "isFree": true
     },
     {
+      "id": "f522818a996c24c1",
+      "city": "Surrey",
+      "title": "Robin Hood: The Panto",
+      "url": "https://www.surrey.ca/news-events/events/robin-hood-panto",
+      "dateLabel": "December 3, 2026 - December 6, 2026",
+      "startDate": "2026-12-03",
+      "endDate": "2026-12-06",
+      "time": "Time not published — check event link",
+      "location": "Main Stage at the Surrey Arts Centre; 13750 88 Ave, Surrey, BC",
+      "description": "The evil Sheriff of Nottingham has taxed and taunted the villagers till they have nothing left. Thank goodness Robin Hood and his Merry Men are able to steal some of their belongings back. But the Sheriff and his wicked henchmen have hatched a plot to capture Robin at an archery contest. And to top it all off, the Sheriff has fallen for Maid Marian, Robin's true love. Will Robin be able to foil the Sheriff's plan and rescue Marian? Come see FVMT's panto, Robin Hood! at the Surrey Arts Centre to find out! Get Tickets Show dates and times Date Time November 27, 2026 7:30-9:45pm November 28, 2026 2:30-4:45pm November 29, 2026 2:30-4:45pm December 3, 2026 7:30-9:45pm December 4, 2026 7:30-9:45pm December 5, 2026 2:30-4:45pm 7:30-9:45pm December 6, 2026 2:30-4:45pm",
+      "category": "Community & festivals",
+      "sourceCategories": "Newton Community-Hosted",
+      "price": "Adults: $35 Children (ages 12 and under): $25 Seniors (ages 60+): $30",
+      "isFree": false
+    },
+    {
       "id": "9d1a9aa9438c36c6",
       "city": "Surrey",
       "title": "Thursday Artist Talk: Anoop Dhaliwal, “Mindfulness. Material. Making.”",
@@ -91,6 +107,22 @@
       "description": "Using materials such as rocks, paper, pen, and coloured pencils, participants are encouraged to express themselves freely and connect back to stillness. Space is limited. Contact [email protected] to register.",
       "category": "Arts & culture",
       "sourceCategories": "Whalley and City Centre Arts & Culture Surrey Art Gallery",
+      "price": "Free",
+      "isFree": true
+    },
+    {
+      "id": "51881fd014520eda",
+      "city": "Surrey",
+      "title": "WinterFest at MOS",
+      "url": "https://www.surrey.ca/arts-culture/museum-of-surrey/whats-on/winterfest-mos",
+      "dateLabel": "December 3, 2026 - December 20, 2026",
+      "startDate": "2026-12-03",
+      "endDate": "2026-12-20",
+      "time": "Time not published — check event link",
+      "location": "17710 56a Ave, Surrey, BC",
+      "description": "Celebrate the magic of the holiday season at WinterFest at Museum of Surrey! Bring your family and friends for festive fun, creative activities and special experiences that bring our community together. From holiday traditions and Indigenous programming to hands-on crafts and sensory-friendly experiences, there are plenty of ways to make meaningful memories this season. Explore the WinterFest events November 21 – Christmas Tree Fest Get into the holiday spirit at Christmas Tree Fest! Vote for your favourite Christmas tree and enter for a chance to win a holiday prize. Participating businesses Auxiliary for BC Children’s Hospital Balance Real Estate Group Carol-Ann Photography Clover Hills Dental Clover Towing Cloverdale BIA Cloverdale District Chamber of Commerce Heritage Smiles Dental Historic Stewart Farm Honeybee Centre Katronis Real Estate Kwantlen Polytechnic University Naked Cake Company Nature and Nurture Academy Pillarstone Skin & Co Roots & Wings Montessori Preschool Sources: Life Skills Centre Splitz Gymnastics stɑl̓əw̓ Arts and Cultural Society Surrey Archives Surrey Association of Community Living Thrive Greenery and Gifts Turkey's Party Makers White Rock Gymnastics Athletics Society November 29 – Sensory Santa Meet Santa in a calm, sensory-friendly environment designed for neurodiverse children and their families. Enjoy a more comfortable and inclusive holiday experience together. December 5 – stɑl’əw̓ Craft Fair Celebrate Indigenous creativity and culture through Indigenous programming, and browse the artisan market for unique, handcrafted treasures. December 12 – Merry Makers Get creative with holiday crafts, search for Santa and his elves, and explore fun, hands-on STEAM activities for the whole family. Whether you're starting a new holiday tradition, discovering local artistry or enjoying creative activities with the kids, WinterFest offers something special for everyone. Make Museum of Surrey part of your holiday plans and celebrate the season with us! Thank you to our media sponsor Bell Media.",
+      "category": "Arts & culture",
+      "sourceCategories": "Cloverdale Children Festivals Museum of Surrey",
       "price": "Free",
       "isFree": true
     },
@@ -173,6 +205,22 @@
       "sourceCategories": "Culture & Heritage Events Literary / Library",
       "price": "Free",
       "isFree": true
+    },
+    {
+      "id": "ce0d6acb4c8d097b",
+      "city": "Surrey",
+      "title": "Beaded Ornament Workshop",
+      "url": "https://www.surrey.ca/news-events/events/beaded-ornament-workshop",
+      "dateLabel": "December 5, 2026",
+      "startDate": "2026-12-05",
+      "endDate": "2026-12-05",
+      "time": "10:00am - 2:00pm",
+      "location": "Totest Aleng: Indigenous Learning House, 13723 Crescent Road, Surrey",
+      "description": "Make a custom decoration Join Sheila Lowe at Totest Aleng to create a beaded Christmas tree ornament. Learn new techniques in a welcoming, hands-on workshop—perfect for beginners who enjoy detailed, delicate, collaborative craft making environment. For ages 12+. About the instructor Whether it be painting, creative writing, drum making or traditional materials creations, Sheila is influenced by her life, her Metis culture and her own indigeneity. Register online or by phone at 504-501-5100 . “As you learn, you grow and change with emotions just as colours change through the seasons.” -Sheila Lowe",
+      "category": "Arts & culture",
+      "sourceCategories": "South Surrey Arts & Culture Heritage Totest Aleng",
+      "price": "$32.10 per person",
+      "isFree": false
     },
     {
       "id": "9b95974cc4eb109c",
@@ -440,7 +488,7 @@
       "endDate": "2026-12-05",
       "time": "10:00am - 2:00pm",
       "location": "Clayton Community Centre, 7155 187a St, Surrey, BC",
-      "description": "Join us to celebrate with your neighbours at this free community event filled with fun, connection, and community spirit! Enjoy a variety of activities, ranging from cookie decorating, face-painting, to snowflake making and theatre performances! Schedule All events are 10am-2pm unless stated otherwise. Gymnasium Stay and Play 10am-12pm Community Kitchen Cookie Decorating Lobby Face Painting Table Top Activities Giant Games Popcorn Machine & Self Serve Hot Chocolate Music with Pat Chessel and Colin Sankey World Photography Cup Exhibition Library (Upstairs) Winter Family Storytime | Surrey Libraries 10:30-11:15am Family Movie: Penguins of Madagascar | Surrey Libraries 12:00-1:30pm Performing Arts Studio Royal Canadian Theatre Company : will take over the Performing Arts Studio for this event. Engage with theatrically-themed crafts and games, and don’t miss your photo op with Panto characters. Visual Arts Studio Snowflake Making Weaving with Clayton's Artist in Residence, Mariel Nelms Arts Hallway ( in front of theatre) Engage with Arts & Culture Groups across City of Surrey! Soundscape Choir : Soundscape is a Surrey-based, auditioned, mixed-voice a cappella chorus, under the direction of Sam Dabrusin. With 31 years as a chorus, they sing a repertoire of tunes from the '40's and 50’s to the present. Don’t miss their engagement table, or the pop-up performance at 11am in the lobby! Westcoast Chorus: Westcoast Harmony Chorus is a group of women and people of marginalized genders who love to sing and are personally committed to excellence and lasting friendships. Come visit their table for a musical craft (while supplies last!) Shufa Foundation : Try your hand at the ancient art of Chinese calligraphy and learn about how this meditative practice is for everyone. Surrey Photography Club : Interested in Photography? Surrey Photography Club members will be present to show off their exhibition and talk about the art form. Vancouver Cantonese Opera : Prepare to be mesmerized by a spectacular Cantonese opera signature makeup demonstration and special pop-up water dance. Woodworking Studio Urban Woodworker : Learn about the woodworking studio from professional educators and highly skilled craftspeople. MP 117 Peace Arch Weavers : Demos and activities. MP 107 Honeybee Centre : Dipped candle making. MP 106 Folk Star Arts Academy: Participate in Bhangra mini-workshops, share knowledge about Punjabi folk dance and cultural traditions, and discover traditional Punjabi musical instruments.",
+      "description": "Join us to celebrate with your neighbours at this free community event filled with fun, connection, and community spirit! Enjoy a variety of activities, ranging from cookie decorating, face-painting, to snowflake making and theatre performances! Schedule All events are 10am-2pm unless stated otherwise. Gymnasium Stay and Play 10am-12pm Community Kitchen Cookie Decorating Lobby Face Painting Table Top Activities Giant Games Popcorn Machine & Self Serve Hot Chocolate Music with Pat Chessel and Colin Sankey World Photography Cup Exhibition Library (Upstairs) Winter Family Storytime | Surrey Libraries 10:30-11:15am Family Movie: Penguins of Madagascar | Surrey Libraries 12:00-1:30pm Performing Arts Studio Royal Canadian Theatre Company : will take over the Performing Arts Studio for this event. Engage with theatrically-themed crafts and games, and don’t miss your photo op with Panto characters. Visual Arts Studio Snowflake Making Weaving with Clayton's Artist in Residence, Mariel Nelms Arts Hallway ( in front of theatre) Engage with Arts & Culture Groups across City of Surrey! Soundscape Chorus : Soundscape is a Surrey-based, auditioned, mixed-voice a cappella chorus, under the direction of Sam Dabrusin. With 31 years as a chorus, they sing a repertoire of tunes from the '40's and 50’s to the present. Don’t miss their engagement table, or the pop-up performance at 11am in the lobby! Westcoast Chorus: Westcoast Harmony Chorus is a group of women and people of marginalized genders who love to sing and are personally committed to excellence and lasting friendships. Come visit their table for a musical craft (while supplies last!) Shufa Foundation : Try your hand at the ancient art of Chinese calligraphy and learn about how this meditative practice is for everyone. Surrey Photography Club : Interested in Photography? Surrey Photography Club members will be present to show off their exhibition and talk about the art form. Vancouver Cantonese Opera : Prepare to be mesmerized by a spectacular Cantonese opera signature makeup demonstration and special pop-up water dance. Woodworking Studio Urban Woodworker : Learn about the woodworking studio from professional educators and highly skilled craftspeople. MP 117 Peace Arch Weavers : Demos and activities. MP 107 Honeybee Centre : Dipped candle making. MP 106 Folk Star Arts Academy: Participate in Bhangra mini-workshops, share knowledge about Punjabi folk dance and cultural traditions, and discover traditional Punjabi musical instruments.",
       "category": "Arts & culture",
       "sourceCategories": "Cloverdale Arts & Culture Community Art",
       "price": "Free",
@@ -1131,6 +1179,22 @@
       "description": "Clayton Community Centre's Artist in Residence, Mariel Nelms’ project Future Archives , invites community members to be co-authors of Surrey’s next chapter by exploring the influential individuals that have come before and considering our roles in the future. Nelms invites community members to participate in free portrait sessions, creative workshops, and meaningful conversations. Come out to one or all of the sessions listed, and visit Artists in Residence for more about the project and the exciting end result! Pop-Up portrait studio Come get your professional photo taken for the project. September 13, 10am-2pm September 18, 5-9pm September 27, 10am-2pm Weaving workshops Learn to upcycle recycled materials into woven textiles. October 11, 10am-2pm October 25, 10am-2pm December 5, 10am-2pm Weave-a-Thons Help complete the hanging installation by joining Mariel for a marathon of weaving! First time weavers are welcome, instructions and materials provided! November 21, 10am-1pm December 12, 10am-1pm Opening of Future Archives Unveiling of final artwork and community celebration. January 16, 3-5pm",
       "category": "Arts & culture",
       "sourceCategories": "Cloverdale Arts & Culture Community Art",
+      "price": "Free",
+      "isFree": true
+    },
+    {
+      "id": "97442168c5cfcc9d",
+      "city": "Surrey",
+      "title": "Commercial Vehicle Driver Education Session",
+      "url": "https://www.surrey.ca/news-events/events/commercial-vehicle-driver-education-session",
+      "dateLabel": "January 18, 2027",
+      "startDate": "2027-01-18",
+      "endDate": "2027-01-18",
+      "time": "8:00am - 12:00pm",
+      "location": "6651 148 Street (Room 115), Surrey, BC",
+      "description": "The City of Surrey, in partnership with the Lower Mainland District Commercial Vehicle Enforcement (LMDCVE) team, WorkSafeBC and other agencies, invites commercial vehicle drivers to attend a free information session. Learn about vehicle safety, regulations and requirements to help keep your vehicle compliant and safe on the road. Session topics Driver and operator responsibilities for staying compliant Commercial vehicle safety and inspection requirements Rules and regulations for commercial transportation Truck routes and dangerous goods routes in Surrey When permits are required for oversize and overweight vehicles To register, email [email protected] by January 8, 2027, and provide the following: Participant name(s) Email address Contact phone number Employer name (or indicate self-employed) Resources Surrey Truck Route Network & Dangerous Routes Map Oversized & Overweight Vehicles & Permits",
+      "category": "Community & festivals",
+      "sourceCategories": "",
       "price": "Free",
       "isFree": true
     },
