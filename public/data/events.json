@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-03T08:55:45-07:00",
+  "updatedAt": "2026-12-04T14:30:53-07:00",
   "timezone": "America/Vancouver",
   "sources": {
     "Surrey": {
-      "updatedAt": "2026-12-03T08:55:45-07:00",
+      "updatedAt": "2026-12-04T14:30:53-07:00",
       "status": "ok",
-      "count": 98
+      "count": 102
     },
     "Richmond": {
-      "updatedAt": "2026-12-03T08:55:45-07:00",
+      "updatedAt": "2026-12-04T14:30:53-07:00",
       "status": "ok",
-      "count": 16
+      "count": 18
     }
   },
   "events": [
@@ -31,6 +31,22 @@
       "isFree": true
     },
     {
+      "id": "95369a4a77431254",
+      "city": "Richmond",
+      "title": "Lam Tung Pang: Out of This World",
+      "url": "https://www.richmond.ca/culture/calendar/search/Event.aspx?EventID=19170",
+      "dateLabel": "Saturday, Oct 24, 2026 Saturday, Jan 02, 2027",
+      "startDate": "2026-10-24",
+      "endDate": "2027-01-02",
+      "time": "Various times. Refer to the website for details.",
+      "location": "7700 Minoru Gate",
+      "description": "For his first solo exhibition in Canada, Lam Tung Pang presents a multifaceted body of work that spans the three-and-a-half years since his move from Hong Kong to Richmond. Since relocating, Lam has been developing a new visual vernacular that reflects the deconstruction and reconstruction of his own sense of self. Rooted in the intimate realities of leaving home and beginning again, his work speaks to the broader human experience of migration and belonging across today’s shifting global landscape. With a practice that has spanned Hong Kong, London, Beijing, and Vancouver, Lam is part of a global movement of artists navigating transnational lives. More Information This event is for All Ages. This is an accessible site. This event is free.",
+      "category": "Arts & culture",
+      "sourceCategories": "Gallery & Museum RAG Exhibit",
+      "price": "Free",
+      "isFree": true
+    },
+    {
       "id": "a24354133069554c",
       "city": "Richmond",
       "title": "Holiday Magic Takes Over Lansdowne Centre This Season!",
@@ -45,86 +61,6 @@
       "sourceCategories": "Christmas Events Festival",
       "price": "",
       "isFree": false
-    },
-    {
-      "id": "6213698e62c06e2a",
-      "city": "Richmond",
-      "title": "Disability Voices 2026: Blind-Led Tours of the Richmond Art Gallery (English and Mandarin)",
-      "url": "https://www.richmond.ca/culture/calendar/search/Event.aspx?EventID=19169",
-      "dateLabel": "Thursday, Dec 03, 2026",
-      "startDate": "2026-12-03",
-      "endDate": "2026-12-03",
-      "time": "English tour: 10:00-11:00am; Mandarin tour: 11:00am-noon",
-      "location": "7700 Minoru Gate",
-      "description": "This event is part of the \"Disability Voices: Art, Story & Belonging\" event series, in recognition of International Day of Persons with Disabilities. For more information on this event and others, visit richmond.ca/DisabilityVoices. English tour: 10:00-11:00am Mandarin tour: 11:00am-noon Learn more about the Richmond Art Gallery’s exhibition with a blind-led tour facilitated by Johnny (Tiger) Tai, a Richmond-based artist with sight loss and partial deafness. These unique tours allow visitors to experience contemporary art through visual and non-visual perspectives, challenging traditional ways of engaging with gallery spaces. Registration recommended. Tours take place in a dimly lit space with some artworks positioned on the floor. More Information This event is for All Ages. This is an accessible site. This event is free.",
-      "category": "Arts & culture",
-      "sourceCategories": "Gallery & Museum RAG Exhibit",
-      "price": "Free",
-      "isFree": true
-    },
-    {
-      "id": "bf64dbc4cde2b750",
-      "city": "Surrey",
-      "title": "International Day of Persons with Disabilities",
-      "url": "https://www.surrey.ca/news-events/events/international-day-of-persons-disabilities",
-      "dateLabel": "December 3, 2026",
-      "startDate": "2026-12-03",
-      "endDate": "2026-12-03",
-      "time": "11:00am - 1:00pm",
-      "location": "Surrey City Hall; 13450 104 Ave, Surrey, BC",
-      "description": "Join the Surrey Accessibility Leadership Team (SALT) to celebrate International Day of Persons with Disabilities (IDPD) — a United Nations-sanctioned day that promotes understanding of disability issues and supports the dignity, rights, and well-being of persons with disabilities. About IDPD This day is an opportunity to: Celebrate the contributions of people with disabilities in all areas of society. Raise awareness about physical, social, and attitudinal barriers that limit inclusion. Promote action toward creating accessible and inclusive environments for everyone. Event details Join us for coffee/tea, donuts, interactive activities, and a special program listed below: Indigenous welcome with perspectives on disability Hear from advocate Bill Conway and engage in an interactive simulation maze Meet SALT members and learn about their advocacy Meet Special Olympics athletes and learn more about Special Olympics BC Try out the Paralympic sport boccia with our Accessibility and Inclusion team Learn about the City's Age-Friendly Strategy Demo an Evac Chair Connect with community organizations like Equal Access Collective, ORCAS Society of BC and Self-Advocates of Semiahmoo Enjoy complimentary fruit, coffee, tea and donuts, and win fun prizes If you have any questions about the event, please reach out to [email protected] . If you require ASL interpretation, please contact Amber Quan at 604-598-5867 .",
-      "category": "Sports & wellness",
-      "sourceCategories": "Whalley and City Centre Recreation",
-      "price": "Free!",
-      "isFree": true
-    },
-    {
-      "id": "f522818a996c24c1",
-      "city": "Surrey",
-      "title": "Robin Hood: The Panto",
-      "url": "https://www.surrey.ca/news-events/events/robin-hood-panto",
-      "dateLabel": "December 3, 2026 - December 6, 2026",
-      "startDate": "2026-12-03",
-      "endDate": "2026-12-06",
-      "time": "Time not published — check event link",
-      "location": "Main Stage at the Surrey Arts Centre; 13750 88 Ave, Surrey, BC",
-      "description": "The evil Sheriff of Nottingham has taxed and taunted the villagers till they have nothing left. Thank goodness Robin Hood and his Merry Men are able to steal some of their belongings back. But the Sheriff and his wicked henchmen have hatched a plot to capture Robin at an archery contest. And to top it all off, the Sheriff has fallen for Maid Marian, Robin's true love. Will Robin be able to foil the Sheriff's plan and rescue Marian? Come see FVMT's panto, Robin Hood! at the Surrey Arts Centre to find out! Get Tickets Show dates and times Date Time November 27, 2026 7:30-9:45pm November 28, 2026 2:30-4:45pm November 29, 2026 2:30-4:45pm December 3, 2026 7:30-9:45pm December 4, 2026 7:30-9:45pm December 5, 2026 2:30-4:45pm 7:30-9:45pm December 6, 2026 2:30-4:45pm",
-      "category": "Community & festivals",
-      "sourceCategories": "Newton Community-Hosted",
-      "price": "Adults: $35 Children (ages 12 and under): $25 Seniors (ages 60+): $30",
-      "isFree": false
-    },
-    {
-      "id": "9d1a9aa9438c36c6",
-      "city": "Surrey",
-      "title": "Thursday Artist Talk: Anoop Dhaliwal, “Mindfulness. Material. Making.”",
-      "url": "https://www.surrey.ca/news-events/events/thursday-artist-talk-anoop-dhaliwal-mindfulness-material-making",
-      "dateLabel": "December 3, 2026",
-      "startDate": "2026-12-03",
-      "endDate": "2026-12-03",
-      "time": "7:00pm - 8:30pm",
-      "location": "Surrey Art Gallery, 13750 88 Ave, Surrey, BC",
-      "description": "Using materials such as rocks, paper, pen, and coloured pencils, participants are encouraged to express themselves freely and connect back to stillness. Space is limited. Contact [email protected] to register.",
-      "category": "Arts & culture",
-      "sourceCategories": "Whalley and City Centre Arts & Culture Surrey Art Gallery",
-      "price": "Free",
-      "isFree": true
-    },
-    {
-      "id": "51881fd014520eda",
-      "city": "Surrey",
-      "title": "WinterFest at MOS",
-      "url": "https://www.surrey.ca/arts-culture/museum-of-surrey/whats-on/winterfest-mos",
-      "dateLabel": "December 3, 2026 - December 20, 2026",
-      "startDate": "2026-12-03",
-      "endDate": "2026-12-20",
-      "time": "Time not published — check event link",
-      "location": "17710 56a Ave, Surrey, BC",
-      "description": "Celebrate the magic of the holiday season at WinterFest at Museum of Surrey! Bring your family and friends for festive fun, creative activities and special experiences that bring our community together. From holiday traditions and Indigenous programming to hands-on crafts and sensory-friendly experiences, there are plenty of ways to make meaningful memories this season. Explore the WinterFest events November 21 – Christmas Tree Fest Get into the holiday spirit at Christmas Tree Fest! Vote for your favourite Christmas tree and enter for a chance to win a holiday prize. Participating businesses Auxiliary for BC Children’s Hospital Balance Real Estate Group Carol-Ann Photography Clover Hills Dental Clover Towing Cloverdale BIA Cloverdale District Chamber of Commerce Heritage Smiles Dental Historic Stewart Farm Honeybee Centre Katronis Real Estate Kwantlen Polytechnic University Naked Cake Company Nature and Nurture Academy Pillarstone Skin & Co Roots & Wings Montessori Preschool Sources: Life Skills Centre Splitz Gymnastics stɑl̓əw̓ Arts and Cultural Society Surrey Archives Surrey Association of Community Living Thrive Greenery and Gifts Turkey's Party Makers White Rock Gymnastics Athletics Society November 29 – Sensory Santa Meet Santa in a calm, sensory-friendly environment designed for neurodiverse children and their families. Enjoy a more comfortable and inclusive holiday experience together. December 5 – stɑl’əw̓ Craft Fair Celebrate Indigenous creativity and culture through Indigenous programming, and browse the artisan market for unique, handcrafted treasures. December 12 – Merry Makers Get creative with holiday crafts, search for Santa and his elves, and explore fun, hands-on STEAM activities for the whole family. Whether you're starting a new holiday tradition, discovering local artistry or enjoying creative activities with the kids, WinterFest offers something special for everyone. Make Museum of Surrey part of your holiday plans and celebrate the season with us! Thank you to our media sponsor Bell Media.",
-      "category": "Arts & culture",
-      "sourceCategories": "Cloverdale Children Festivals Museum of Surrey",
-      "price": "Free",
-      "isFree": true
     },
     {
       "id": "2b340562b5cd9414",
@@ -159,6 +95,22 @@
       "isFree": true
     },
     {
+      "id": "9c7b84f08fb52e4c",
+      "city": "Surrey",
+      "title": "Robin Hood: The Panto",
+      "url": "https://www.surrey.ca/news-events/events/robin-hood-panto",
+      "dateLabel": "December 4, 2026 - December 6, 2026",
+      "startDate": "2026-12-04",
+      "endDate": "2026-12-06",
+      "time": "Time not published — check event link",
+      "location": "Main Stage at the Surrey Arts Centre; 13750 88 Ave, Surrey, BC",
+      "description": "The evil Sheriff of Nottingham has taxed and taunted the villagers till they have nothing left. Thank goodness Robin Hood and his Merry Men are able to steal some of their belongings back. But the Sheriff and his wicked henchmen have hatched a plot to capture Robin at an archery contest. And to top it all off, the Sheriff has fallen for Maid Marian, Robin's true love. Will Robin be able to foil the Sheriff's plan and rescue Marian? Come see FVMT's panto, Robin Hood! at the Surrey Arts Centre to find out! Get Tickets Show dates and times Date Time November 27, 2026 7:30-9:45pm November 28, 2026 2:30-4:45pm November 29, 2026 2:30-4:45pm December 3, 2026 7:30-9:45pm December 4, 2026 7:30-9:45pm December 5, 2026 2:30-4:45pm 7:30-9:45pm December 6, 2026 2:30-4:45pm",
+      "category": "Community & festivals",
+      "sourceCategories": "Newton Community-Hosted",
+      "price": "Adults: $35 Children (ages 12 and under): $25 Seniors (ages 60+): $30",
+      "isFree": false
+    },
+    {
       "id": "60ce24d2d4c50b25",
       "city": "Surrey",
       "title": "SASSY Awards",
@@ -169,6 +121,38 @@
       "time": "7:00pm - 9:00pm",
       "location": "Surrey City Hall, 13450 104 Ave, Surrey, BC V3T 1V8",
       "description": "The SASSY Awards (Service Above Self Surrey Youth) is Semiahmoo Rotary’s celebration and recognition of the fantastic youth who live, work, volunteer, and learn in Surrey and White Rock. Recognizing and engaging exceptional youth in our community honours the core Rotarian values of Service, Fellowship, Diversity, Integrity and Leadership. Finalists will be selected in each of four categories Community Leadership and Service Diversity, Equity, and Inclusion Leadership and Service Beyond Adversity School Leadership and Service This year, for the first time, each of the four categories will have both Junior (Grade 11 and under) and Senior (Grade 12 and up) divisions. The award recipients of each category will receive a cash award along with a donation that they will present to a charity of their choice: Senior $1000 award $100 donation SASSY Awards Trophy Junior $750 award $100 donation SASSY Awards Trophy Finalists in each category will receive: Senior (2 Finalists) $750 award $100 donation Junior (1 Finalist) $500 award $100 donation The awards will be presented at the Awards Show on Friday, December 4, 2026, at Surrey City Hall. Nominations are now closed! For more information, contact [email protected] and check for updates on the SASSY Awards pages.",
+      "category": "Sports & wellness",
+      "sourceCategories": "Recreation Youth",
+      "price": "Free",
+      "isFree": true
+    },
+    {
+      "id": "1e376237e4aa646b",
+      "city": "Surrey",
+      "title": "WinterFest at MOS",
+      "url": "https://www.surrey.ca/arts-culture/museum-of-surrey/whats-on/winterfest-mos",
+      "dateLabel": "December 4, 2026 - December 20, 2026",
+      "startDate": "2026-12-04",
+      "endDate": "2026-12-20",
+      "time": "Time not published — check event link",
+      "location": "17710 56a Ave, Surrey, BC",
+      "description": "Celebrate the magic of the holiday season at WinterFest at Museum of Surrey! Bring your family and friends for festive fun, creative activities and special experiences that bring our community together. From holiday traditions and Indigenous programming to hands-on crafts and sensory-friendly experiences, there are plenty of ways to make meaningful memories this season. Explore the WinterFest events November 21 – Christmas Tree Fest Get into the holiday spirit at Christmas Tree Fest! Vote for your favourite Christmas tree and enter for a chance to win a holiday prize. Participating businesses Auxiliary for BC Children’s Hospital Balance Real Estate Group Carol-Ann Photography Clover Hills Dental Clover Towing Cloverdale BIA Cloverdale District Chamber of Commerce Heritage Smiles Dental Historic Stewart Farm Honeybee Centre Katronis Real Estate Kwantlen Polytechnic University Naked Cake Company Nature and Nurture Academy Pillarstone Skin & Co Roots & Wings Montessori Preschool Sources: Life Skills Centre Splitz Gymnastics stɑl̓əw̓ Arts and Cultural Society Surrey Archives Surrey Association of Community Living Thrive Greenery and Gifts Turkey's Party Makers White Rock Gymnastics Athletics Society November 29 – Sensory Santa Meet Santa in a calm, sensory-friendly environment designed for neurodiverse children and their families. Enjoy a more comfortable and inclusive holiday experience together. December 5 – stɑl’əw̓ Craft Fair Celebrate Indigenous creativity and culture through Indigenous programming, and browse the artisan market for unique, handcrafted treasures. December 12 – Merry Makers Get creative with holiday crafts, search for Santa and his elves, and explore fun, hands-on STEAM activities for the whole family. Whether you're starting a new holiday tradition, discovering local artistry or enjoying creative activities with the kids, WinterFest offers something special for everyone. Make Museum of Surrey part of your holiday plans and celebrate the season with us! Thank you to our media sponsor Bell Media.",
+      "category": "Arts & culture",
+      "sourceCategories": "Cloverdale Children Festivals Museum of Surrey",
+      "price": "Free",
+      "isFree": true
+    },
+    {
+      "id": "d95792342655b7f7",
+      "city": "Surrey",
+      "title": "Youth Gingerbread House Challenge",
+      "url": "https://www.surrey.ca/news-events/events/youth-gingerbread-house-challenge",
+      "dateLabel": "December 4, 2026 - December 18, 2026",
+      "startDate": "2026-12-04",
+      "endDate": "2026-12-18",
+      "time": "Time not published — check event link",
+      "location": "Various Locations",
+      "description": "Join the Youth Gingerbread House Challenge taking place during select Youth Services drop-in programs at participating Surrey recreation centres this holiday season! Work together with fellow youth to create an edible gingerbread house masterpiece using supplied materials, then compete against other recreation centres for community votes and a chance to win a pizza party for your drop-in group. Challenge dates Build: December 4-13 Community voting: December 14-18 Voting link coming soon! Free for youth with a Youth Services membership . Attend a participating drop-in program and help your recreation centre compete for the win. Participating locations & dates Location Date and time Chuck Bailey Recreation Centre Thurs, Dec 10, 4-8pm (Preteen/Youth) Fri, Dec 11, 4-9pm (Preteen/Youth) Sat, Dec 12, 4-9pm (Preteen/Youth) Clayton Community Centre Fri, Dec 4, 5-8pm (Preteen) Sat, Dec 5, 6:30-9:30pm (Youth) Thurs, Dec 10, 3-6pm (Just for Girls) Cloverdale Recreation Centre Wed, Dec 9, 3-7pm (Just for Girls) Thurs, Dec 10, 3:15-7:15pm (Preteen/Youth) Fleetwood Community Centre Tues, Dec 8, 3:15-6:15pm (Preteen) Thurs, Dec 10, 3:15-6:15pm (Preteen) Fri, Dec 11, 4-8pm (Youth) Fraser Heights Recreation Centre Fri, Dec 11, 4:00-7:45pm (Preteen/Youth) Sat, Dec 12, 4:00-7:45pm (Preteen/Youth) Guildford Recreation Centre Fri, Dec 11, 4:00-8:45pm (Preteen/Youth) Sat, Dec 12, 4:00-7:45pm (Youth) Newton Recreation Centre Sat, Dec 5, 4:00-7:30pm (Preteen/Youth) South Surrey Recreation & Arts Centre Tues, Dec 8, 6:30-8:30pm (Preteen/Youth) Thurs, Dec 10, 7:00-8:30pm (Preteen/Youth) Fri, Dec 12, 3:30-5:00pm (Just for Girls) For more information, connect with your local recreation centre or contact [email protected] .",
       "category": "Sports & wellness",
       "sourceCategories": "Recreation Youth",
       "price": "Free",
@@ -507,6 +491,22 @@
       "description": "Join us for a day filled with incredible vendors, showcasing unique handmade goods perfect for holiday gifting! Visit the wide variety of vendors Experience Indigenous programming Visit Santa from 11am to 1pm. Vendors Spring Salmon Studio Elinor Atkins Art sxwnem Una-Ann Moyer Sandra's Métis Creations Patti Williams Lucia-Rose Métis/Cree Artisans Tina Taphouse Creative Hazel Gludo stɑl̓əw̓ Arts & Cultural Society Salish Hause 41 Nicimos Designs A Piece of Me by JudyG Sheila-Rae Designs B’n Crafty Thelildragonstudio Spirit Bear Designs Hazel Gludo & Walter Knott Made and Found Hawk Lace Dark Laydee Designs Marisa Crafts Things white rabbit Métis Artisan Bcbuttonandbeads Unseeded Beading Sashs Ribbon Creations Sage+Solstice Haisla Dreams Creations Blue Sky Native Artisan Shining Bear Designs Elena's Regal Knits Urban Temple Wellness Anishinaababe x",
       "category": "Arts & culture",
       "sourceCategories": "Cloverdale Arts & Culture Museum of Surrey",
+      "price": "Free",
+      "isFree": true
+    },
+    {
+      "id": "59f9a5895599364f",
+      "city": "Richmond",
+      "title": "2026 Steveston Winter Celebration",
+      "url": "https://www.richmond.ca/culture/calendar/search/Event.aspx?EventID=19203",
+      "dateLabel": "Sunday, Dec 06, 2026",
+      "startDate": "2026-12-06",
+      "endDate": "2026-12-06",
+      "time": "10:00am-2:00pm",
+      "location": "4111 Moncton St",
+      "description": "The Steveston Winter Celebration is back! Bring your family and friends to the Japanese Canadian Cultural Centre on Sunday, December 6 for a day of holiday fun in Steveston. Make a holiday craft, play some games, enjoy live performances and warm up with s’mores by the fire and light refreshments. Santa will be stopping by, too, so come say hello and snap a photo. Date: Sunday, December 6, 2026 Time: 10:00 AM – 2:00 PM Location: Japanese Canadian Cultural Centre, 4255 Moncton St., Richmond Cost: FREE for all ages! Thank you to Tourism Richmond for helping make this free community event possible. See you there, Steveston! More Information This event is for All Ages. This is an accessible site. This event is free.",
+      "category": "Community & festivals",
+      "sourceCategories": "Christmas Events Social / Community Event",
       "price": "Free",
       "isFree": true
     },
@@ -1055,6 +1055,22 @@
       "isFree": false
     },
     {
+      "id": "4ade8a246de287b1",
+      "city": "Surrey",
+      "title": "Celebrate A Life",
+      "url": "https://www.surrey.ca/news-events/events/celebrate-life",
+      "dateLabel": "December 23, 2026",
+      "startDate": "2026-12-23",
+      "endDate": "2026-12-23",
+      "time": "10:00am - 6:00pm",
+      "location": "Semiahmoo Shopping Centre; 1701 152 St, Surrey, BC",
+      "description": "The event runs from December 1 to December 23, 2026, and is open Monday through Saturday from 10am-6pm and on Sunday from 12-5pm. The holidays are a time for joyful celebration with family and friends but remembering those we have lost during this special season can be difficult. Let our Hospice Society Volunteers help you honour a special person. Stop by our table at Semiahmoo Shopping Centre (outside of GS & Company) and write your loved one's name on a paper dove, free of charge, and hang it on our Celebrate a Life Tree. When you donate $20 or more, you will be gifted a beautiful hand painted wooden or clay dove, your keepsake as unique as the life you are honouring. Your donation helps us provide our no-cost grief and palliative support programs and services to everyone in the South Surrey and White Rock community. Learn more",
+      "category": "Community & festivals",
+      "sourceCategories": "South Surrey Community-Hosted",
+      "price": "Free (donations accepted)",
+      "isFree": true
+    },
+    {
       "id": "8be6b72eb431f3c7",
       "city": "Surrey",
       "title": "Jack and the Beanstalk",
@@ -1151,6 +1167,22 @@
       "isFree": false
     },
     {
+      "id": "f188d6e81066a1e5",
+      "city": "Richmond",
+      "title": "Christmas Tree Chipping",
+      "url": "https://www.richmond.ca/culture/calendar/search/Event.aspx?EventID=19190",
+      "dateLabel": "Saturday, Jan 02, 2027 Saturday, Jan 02, 2027",
+      "startDate": "2027-01-02",
+      "endDate": "2027-01-02",
+      "time": "9:00 am - 4:00 pm",
+      "location": "12011 7th Avenue",
+      "description": "\"Richmond offers several options for recycling your tree after the holidays. Help return your tree to nature and create new resources.\" Will be advertised on social and print. More Information This event is for All Ages. This is an accessible site. This event is free.",
+      "category": "Community & festivals",
+      "sourceCategories": "Christmas Events Social / Community Event",
+      "price": "Free",
+      "isFree": true
+    },
+    {
       "id": "2cc15c684cbaca90",
       "city": "Surrey",
       "title": "Summer, 1976",
@@ -1243,6 +1275,22 @@
       "description": "The evening will begin with an exhibition tour at 6pm, led by Jordan Strom, Curator of Exhibitions and Collections. There will be a collage-making activity and a sound performance by Slavko Bucifal and Jeremy Stewart, co-presented with Casse Tête Experimental Music Festival .",
       "category": "Arts & culture",
       "sourceCategories": "Whalley and City Centre Arts & Culture Seniors Surrey Art Gallery Youth",
+      "price": "Free",
+      "isFree": true
+    },
+    {
+      "id": "d9df0f813b2aa2b7",
+      "city": "Surrey",
+      "title": "The Clayton Coffee House",
+      "url": "https://www.surrey.ca/news-events/events/clayton-coffee-house",
+      "dateLabel": "January 29, 2027",
+      "startDate": "2027-01-29",
+      "endDate": "2027-01-29",
+      "time": "6:00pm - 7:30pm",
+      "location": "Performing Arts Studio at Clayton Community Centre, 7155 187a St, Surrey, BC",
+      "description": "Frequently asked questions How do I sign up? Sign up is a first-come, first-served format. When you arrive, please add your name to an available spot on the sign-up sheet. Performers will be scheduled in the order they sign up. Please note, spots are limited. The Clayton Coffee house is still the same great set up and event but with the new sign up format above. How long do I have to perform? To give as many people as possible the opportunity to perform, please keep your set to 5 minutes or less. How does the audio work? You can bring any device that has your audio or tracks but the device needs to have a headphone jack output. We will not be providing any backline. Should I bring an instrument? We will be able to connect two instruments with a 1/4 inch or xlr input. You can bring your own guitar and amp. There will be a piano and two mics available onsite. Do I have to sing? No. The Coffee House is a welcoming space for all kinds of performances and creative expression. Whether you’d like to share a poem, read a piece of writing, sing a song, perform a scene, play an instrument, or showcase something else you’ve been working on, we’d love to see you there. Do I need to be a professional? Not at all! This event is just for fun and it’s open to everyone in the community and for all ages. Come out to perform a watch and see the community creativity come alive! We look forward to seeing you at the next Coffee House November 27! Come out and cheer on local artists at these all-ages, drop-in events. This event is organized by Surrey Civic Theatres .",
+      "category": "Arts & culture",
+      "sourceCategories": "Arts & Culture Community Art Music",
       "price": "Free",
       "isFree": true
     },
@@ -1407,6 +1455,22 @@
       "isFree": true
     },
     {
+      "id": "1bd2214510e4bd71",
+      "city": "Surrey",
+      "title": "Lunar New Year at Museum of Surrey",
+      "url": "https://www.surrey.ca/arts-culture/museum-of-surrey/whats-on/lunar-new-year-museum-of-surrey",
+      "dateLabel": "February 21, 2027",
+      "startDate": "2027-02-21",
+      "endDate": "2027-02-21",
+      "time": "1:00pm - 4:00pm",
+      "location": "17710 56A Avenue, Surrey, BC",
+      "description": "Welcome the Year of the Fire Goat at Museum of Surrey! In partnership with Chinese Village Club, this free event offers an excellent opportunity to learn more about the Lunar New Year as well as Chinese, Korean, and Vietnamese cultures. Interested in partnering with us? Please contact our Communications Coordinator, Athenas Angulo, at [email protected] to discuss sponsorship opportunities.",
+      "category": "Arts & culture",
+      "sourceCategories": "Cloverdale Arts & Culture Museum of Surrey",
+      "price": "Free",
+      "isFree": true
+    },
+    {
       "id": "af7407f56fcac3a1",
       "city": "Surrey",
       "title": "Louisa May Alcott's Little Women",
@@ -1421,6 +1485,22 @@
       "sourceCategories": "Music Surrey Civic Theatres",
       "price": "Zone A: $65 Zone B: $55 Zone C: $34 Arts Club On Tour Subscriptions are also available.",
       "isFree": false
+    },
+    {
+      "id": "ee2ce4cef20c94df",
+      "city": "Surrey",
+      "title": "The Clayton Coffee House",
+      "url": "https://www.surrey.ca/news-events/events/clayton-coffee-house",
+      "dateLabel": "February 26, 2027",
+      "startDate": "2027-02-26",
+      "endDate": "2027-02-26",
+      "time": "6:00pm - 7:30pm",
+      "location": "Performing Arts Studio at Clayton Community Centre, 7155 187a St, Surrey, BC",
+      "description": "Frequently asked questions How do I sign up? Sign up is a first-come, first-served format. When you arrive, please add your name to an available spot on the sign-up sheet. Performers will be scheduled in the order they sign up. Please note, spots are limited. The Clayton Coffee house is still the same great set up and event but with the new sign up format above. How long do I have to perform? To give as many people as possible the opportunity to perform, please keep your set to 5 minutes or less. How does the audio work? You can bring any device that has your audio or tracks but the device needs to have a headphone jack output. We will not be providing any backline. Should I bring an instrument? We will be able to connect two instruments with a 1/4 inch or xlr input. You can bring your own guitar and amp. There will be a piano and two mics available onsite. Do I have to sing? No. The Coffee House is a welcoming space for all kinds of performances and creative expression. Whether you’d like to share a poem, read a piece of writing, sing a song, perform a scene, play an instrument, or showcase something else you’ve been working on, we’d love to see you there. Do I need to be a professional? Not at all! This event is just for fun and it’s open to everyone in the community and for all ages. Come out to perform a watch and see the community creativity come alive! We look forward to seeing you at the next Coffee House November 27! Come out and cheer on local artists at these all-ages, drop-in events. This event is organized by Surrey Civic Theatres .",
+      "category": "Arts & culture",
+      "sourceCategories": "Arts & Culture Community Art Music",
+      "price": "Free",
+      "isFree": true
     },
     {
       "id": "0464c4b2520276f2",
@@ -1629,6 +1709,22 @@
       "sourceCategories": "Whalley and City Centre Arts & Culture Music Seniors Surrey Civic Theatres",
       "price": "Tickets: $39-$45 Part of the Coffee Concert Series Concert: begins at 2pm. Social hour begins at 1pm.",
       "isFree": false
+    },
+    {
+      "id": "f9a63cebb6d1eb0c",
+      "city": "Surrey",
+      "title": "The Clayton Coffee House",
+      "url": "https://www.surrey.ca/news-events/events/clayton-coffee-house",
+      "dateLabel": "April 30, 2027",
+      "startDate": "2027-04-30",
+      "endDate": "2027-04-30",
+      "time": "6:00pm - 7:30pm",
+      "location": "Performing Arts Studio at Clayton Community Centre, 7155 187a St, Surrey, BC",
+      "description": "Frequently asked questions How do I sign up? Sign up is a first-come, first-served format. When you arrive, please add your name to an available spot on the sign-up sheet. Performers will be scheduled in the order they sign up. Please note, spots are limited. The Clayton Coffee house is still the same great set up and event but with the new sign up format above. How long do I have to perform? To give as many people as possible the opportunity to perform, please keep your set to 5 minutes or less. How does the audio work? You can bring any device that has your audio or tracks but the device needs to have a headphone jack output. We will not be providing any backline. Should I bring an instrument? We will be able to connect two instruments with a 1/4 inch or xlr input. You can bring your own guitar and amp. There will be a piano and two mics available onsite. Do I have to sing? No. The Coffee House is a welcoming space for all kinds of performances and creative expression. Whether you’d like to share a poem, read a piece of writing, sing a song, perform a scene, play an instrument, or showcase something else you’ve been working on, we’d love to see you there. Do I need to be a professional? Not at all! This event is just for fun and it’s open to everyone in the community and for all ages. Come out to perform a watch and see the community creativity come alive! We look forward to seeing you at the next Coffee House November 27! Come out and cheer on local artists at these all-ages, drop-in events. This event is organized by Surrey Civic Theatres .",
+      "category": "Arts & culture",
+      "sourceCategories": "Arts & Culture Community Art Music",
+      "price": "Free",
+      "isFree": true
     },
     {
       "id": "a6d61c8569235b4e",
