@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-07T20:01:35-07:00",
+  "updatedAt": "2026-12-08T17:09:56-07:00",
   "timezone": "America/Vancouver",
   "sources": {
     "Surrey": {
-      "updatedAt": "2026-12-07T20:01:35-07:00",
+      "updatedAt": "2026-12-08T17:09:56-07:00",
       "status": "ok",
-      "count": 100
+      "count": 102
     },
     "Richmond": {
-      "updatedAt": "2026-12-07T20:01:35-07:00",
+      "updatedAt": "2026-12-08T17:09:56-07:00",
       "status": "ok",
-      "count": 8
+      "count": 10
     }
   },
   "events": [
@@ -79,28 +79,12 @@
       "isFree": false
     },
     {
-      "id": "d10dc7351ca2bbd0",
-      "city": "Surrey",
-      "title": "Regular Council Meeting - Public Hearing",
-      "url": "https://www.surrey.ca/news-events/events/regular-council-meeting-public-hearing",
-      "dateLabel": "December 7, 2026",
-      "startDate": "2026-12-07",
-      "endDate": "2026-12-07",
-      "time": "7:00pm - 10:00pm",
-      "location": "Online and in-person at City Hall, 13450 - 104 Avenue, Surrey, BC",
-      "description": "Learn how to attend and participate in Council Meetings , or view the livestream from home. To find out what will be discussed at the meeting, see our list of upcoming Council Meeting Public Hearing Items . Council meetings are held every other Monday evening at City Hall, with some exceptions. See the Council Meeting Schedule for full details.",
-      "category": "Community & festivals",
-      "sourceCategories": "Public Meetings & Open Houses",
-      "price": "Free",
-      "isFree": true
-    },
-    {
-      "id": "1f7ecb480cf1504d",
+      "id": "d8b7baa215262d21",
       "city": "Surrey",
       "title": "WinterFest at MOS",
       "url": "https://www.surrey.ca/arts-culture/museum-of-surrey/whats-on/winterfest-mos",
-      "dateLabel": "December 7, 2026 - December 20, 2026",
-      "startDate": "2026-12-07",
+      "dateLabel": "December 8, 2026 - December 20, 2026",
+      "startDate": "2026-12-08",
       "endDate": "2026-12-20",
       "time": "Time not published — check event link",
       "location": "17710 56a Ave, Surrey, BC",
@@ -591,6 +575,22 @@
       "isFree": true
     },
     {
+      "id": "4b9268884e6cc544",
+      "city": "Surrey",
+      "title": "Regular Council Meeting - Public Hearing",
+      "url": "https://www.surrey.ca/news-events/events/regular-council-meeting-public-hearing",
+      "dateLabel": "December 21, 2026",
+      "startDate": "2026-12-21",
+      "endDate": "2026-12-21",
+      "time": "7:00pm - 10:00pm",
+      "location": "Online and in-person at City Hall, 13450 - 104 Avenue, Surrey, BC",
+      "description": "Learn how to attend and participate in Council Meetings , or view the livestream from home. To find out what will be discussed at the meeting, see our list of upcoming Council Meeting Public Hearing Items . Council meetings are held every other Monday evening at City Hall, with some exceptions. See the Council Meeting Schedule for full details.",
+      "category": "Community & festivals",
+      "sourceCategories": "Public Meetings & Open Houses",
+      "price": "Free",
+      "isFree": true
+    },
+    {
       "id": "bacddef56aba95de",
       "city": "Surrey",
       "title": "Jack and the Beanstalk",
@@ -637,6 +637,22 @@
       "sourceCategories": "Whalley and City Centre Community-Hosted",
       "price": "$18.75-38.75",
       "isFree": false
+    },
+    {
+      "id": "e1878dafd99f906b",
+      "city": "Surrey",
+      "title": "Game Night at Skating at Civic Plaza",
+      "url": "https://www.surrey.ca/news-events/events/game-night-skating-civic-plaza",
+      "dateLabel": "December 25, 2026 - December 30, 2026",
+      "startDate": "2026-12-25",
+      "endDate": "2026-12-30",
+      "time": "Time not published — check event link",
+      "location": "13450 104 Ave, Surrey, BC",
+      "description": "Bring your skates to enjoy free outdoor skating under the covered ice rink, or rent skates for $5 a pair. Enjoy a bright, festive atmosphere and free games and activities. Relax and warm up with drinks and snacks for purchase from the on-site cafe. This week's highlights Giant Lite Brite 4-Player Pac-Man Board games Mini golf",
+      "category": "Sports & wellness",
+      "sourceCategories": "Whalley and City Centre Civic Plaza Recreation",
+      "price": "Free",
+      "isFree": true
     },
     {
       "id": "8f8813d5d1d3599f",
@@ -719,20 +735,52 @@
       "isFree": false
     },
     {
-      "id": "f188d6e81066a1e5",
+      "id": "121cb084d3971ff9",
+      "city": "Richmond",
+      "title": "New Year's Day Skate",
+      "url": "https://www.richmond.ca/culture/calendar/search/Event.aspx?EventID=19205",
+      "dateLabel": "Friday, Jan 01, 2027",
+      "startDate": "2027-01-01",
+      "endDate": "2027-01-01",
+      "time": "10:00am-2:00pm",
+      "location": "6111 River Road",
+      "description": "Ring in 2027 with a New Year's Day tradition at the Richmond Olympic Oval. Join us for a free family skate and celebrate the start of the new year with family and friends on the ice. Whether you're a seasoned skater or lacing up for the first time, everyone is welcome to enjoy this community event and kick off the year with an active day at the Oval. Skate rentals are available for a fee. Rental sizes and quantities are limited and available on a first-come, first-served basis. More Information This event is for All Ages. This is an accessible site. This event is free.",
+      "category": "Community & festivals",
+      "sourceCategories": "Christmas Events Skating",
+      "price": "Free",
+      "isFree": true
+    },
+    {
+      "id": "1242e7d421c238ea",
       "city": "Richmond",
       "title": "Christmas Tree Chipping",
       "url": "https://www.richmond.ca/culture/calendar/search/Event.aspx?EventID=19190",
-      "dateLabel": "Saturday, Jan 02, 2027 Saturday, Jan 02, 2027",
+      "dateLabel": "Saturday, Jan 02, 2027",
       "startDate": "2027-01-02",
       "endDate": "2027-01-02",
-      "time": "9:00 am - 4:00 pm",
+      "time": "9:00am-4:00 pm",
       "location": "12011 7th Avenue",
-      "description": "\"Richmond offers several options for recycling your tree after the holidays. Help return your tree to nature and create new resources.\" Will be advertised on social and print. More Information This event is for All Ages. This is an accessible site. This event is free.",
+      "description": "Richmond offers several options for recycling your tree after the holidays. Help return your tree to nature and create new resources. More Information This event is for All Ages. This is an accessible site. This event is free.",
       "category": "Community & festivals",
       "sourceCategories": "Christmas Events Social / Community Event",
       "price": "Free",
       "isFree": true
+    },
+    {
+      "id": "685b59ef7f1e665e",
+      "city": "Richmond",
+      "title": "The Vault Card Show",
+      "url": "https://www.richmond.ca/culture/calendar/search/Event.aspx?EventID=19207",
+      "dateLabel": "Saturday, Jan 02, 2027 Sunday, Jan 03, 2027",
+      "startDate": "2027-01-02",
+      "endDate": "2027-01-03",
+      "time": "Jan 2: 11:00am-6:00pm Jan 3: 11:00am-5:00pm",
+      "location": "6111 River Road",
+      "description": "The Vault Card Show, presented by Collectr, is bringing its biggest show yet to the Richmond Olympic Oval for two days. Explore 240+ vendor tables full of Pokémon, One Piece, Magic: The Gathering, Yu-Gi-Oh, sports cards and more, with plenty of chances to buy, sell and trade. The first 50 people in line each day get free booster packs, and we're giving away a 10K Challenge binder packed with cards. Food and drinks are available on site all weekend. It's a fun, family-friendly event for seasoned collectors and first-timers alike. Tickets: https://tickets.thevaultcardshow.ca/events/thevaultcardshow/2444274 More Information This event is for All Ages. This is an accessible site. See website",
+      "category": "Learn & create",
+      "sourceCategories": "Meetings / Conventions / Lectures / Workshops Trade Shows",
+      "price": "",
+      "isFree": false
     },
     {
       "id": "c231e5a6d335a9c0",
@@ -1004,6 +1052,22 @@
       "category": "Arts & culture",
       "sourceCategories": "Arts & Culture Music Surrey Civic Theatres",
       "price": "Tickets: $25",
+      "isFree": false
+    },
+    {
+      "id": "f9b3afab6e18f2ef",
+      "city": "Surrey",
+      "title": "Sport for Life Summit",
+      "url": "https://www.surrey.ca/news-events/events/sport-life-summit",
+      "dateLabel": "February 9, 2027 - February 11, 2027",
+      "startDate": "2027-02-09",
+      "endDate": "2027-02-11",
+      "time": "Time not published — check event link",
+      "location": "Sheraton Vancouver Guildford Hotel",
+      "description": "The Sport for Life Summit brings together leaders who strive to enhance quality sport and physical activity throughout Canada. By establishing an environment for knowledge sharing and idea generation through thoughtful and open dialogue, the Summit fosters connection, advances best practices and identifies opportunities for innovation. We aspire to ensure quality sport and physical activity programming, and the development of physical literacy, are equitably available to everyone. When everyone has the opportunity to take part in quality sport and physical activity, the benefits to our population and society are immense. People live healthier, more active lives. Those pursuing high performance have a clear pathway and greater possibility for sporting achievement. Communities–from the physical communities in which we live to the collective national sport community–grow stronger and more aligned. Surrey is proud to host Sport for Life Summit at Sheraton Vancouver Guildford Hotel this February!",
+      "category": "Sports & wellness",
+      "sourceCategories": "Whalley and City Centre Community-Hosted Sport Surrey",
+      "price": "",
       "isFree": false
     },
     {
