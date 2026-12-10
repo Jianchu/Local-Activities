@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-08T17:09:56-07:00",
+  "updatedAt": "2026-12-09T21:16:53-07:00",
   "timezone": "America/Vancouver",
   "sources": {
     "Surrey": {
-      "updatedAt": "2026-12-08T17:09:56-07:00",
+      "updatedAt": "2026-12-09T21:16:53-07:00",
       "status": "ok",
-      "count": 102
+      "count": 101
     },
     "Richmond": {
-      "updatedAt": "2026-12-08T17:09:56-07:00",
+      "updatedAt": "2026-12-09T21:16:53-07:00",
       "status": "ok",
-      "count": 10
+      "count": 11
     }
   },
   "events": [
@@ -79,12 +79,12 @@
       "isFree": false
     },
     {
-      "id": "d8b7baa215262d21",
+      "id": "6f42278aa91615b1",
       "city": "Surrey",
       "title": "WinterFest at MOS",
       "url": "https://www.surrey.ca/arts-culture/museum-of-surrey/whats-on/winterfest-mos",
-      "dateLabel": "December 8, 2026 - December 20, 2026",
-      "startDate": "2026-12-08",
+      "dateLabel": "December 9, 2026 - December 20, 2026",
+      "startDate": "2026-12-09",
       "endDate": "2026-12-20",
       "time": "Time not published — check event link",
       "location": "17710 56a Ave, Surrey, BC",
@@ -93,22 +93,6 @@
       "sourceCategories": "Cloverdale Children Festivals Museum of Surrey",
       "price": "Free",
       "isFree": true
-    },
-    {
-      "id": "bf428662e93d142a",
-      "city": "Surrey",
-      "title": "Sensory Friendly Skates",
-      "url": "https://www.surrey.ca/news-events/events/sensory-friendly-skates",
-      "dateLabel": "December 9, 2026",
-      "startDate": "2026-12-09",
-      "endDate": "2026-12-09",
-      "time": "11:45am - 1:45pm",
-      "location": "South Surrey Arena",
-      "description": "Sensory Friendly Skates are inclusive skating sessions for individuals and families seeking an environment with reduced sensory stimuli. These sessions are designed for those who are autistic, have anxiety or other sensory processing needs or anyone who feels they would benefit from a calmer, more supportive environment. During sensory friendly skates, the environment includes: Reduced noise and no background music Reduced lighting in the lobby Encouraged use of paper towels instead of hand dryers, indicated with signage Designated sensory friendly dressing rooms Clear session times with transition warnings Additional staff available to support Sensory friendly kits available for use while at the facility Signage during sessions include: “Sensory friendly skate happening now” “Sensory Friendly Kits available” “Quiet space” and “Noisy space” “Please use paper towel” “10 minutes remaining” Schedule South Surrey Arena Wednesday, December 9, 11:45am to 1:45pm Borrow a sensory friendly kit Kits include: Noise-cancelling headphones, communication cards, fidget toys, ear plugs and sunglasses. Ask a staff member to borrow one. Learn more The City of Surrey is committed to providing a safe and welcoming environment for patrons with sensory sensitivities to continue recreating and participating in activities. Learn more about the City of Surrey's initiatives to enhance accessibility, remove barriers, and create a more inclusive community .",
-      "category": "Sports & wellness",
-      "sourceCategories": "South Surrey Recreation",
-      "price": "Use your Recreation Surrey pass or pay for a drop-in admission .",
-      "isFree": false
     },
     {
       "id": "d79f881ba058976b",
@@ -173,6 +157,22 @@
       "sourceCategories": "Whalley and City Centre Civic Plaza Recreation",
       "price": "Free",
       "isFree": true
+    },
+    {
+      "id": "1fbdb7c322e95c16",
+      "city": "Richmond",
+      "title": "Winter Wonderland Public Skating",
+      "url": "https://www.richmond.ca/culture/calendar/search/Event.aspx?EventID=19211",
+      "dateLabel": "Friday, Dec 11, 2026 - Sunday, Jan 03, 2027",
+      "startDate": "2026-12-11",
+      "endDate": "2027-01-03",
+      "time": "Schedule: richmond.ca/WinterWonderland",
+      "location": "7551 Minoru Gate",
+      "description": "Skate into the magic of the holidays! Celebrate the season skating beneath thousands of twinkling lights, enjoying festive music and making memories with family and friends. Sensory-friendly* sessions are also available on select dates. *Designed for people with sensory sensitivities, these sessions feature reduced sensory simulation, including no background music, access to a quiet room and full arena lighting. Check the skating schedule and plan a festive visit to Minoru Arenas. More Information This event is for All Ages. This is an accessible site. Regular admission rates",
+      "category": "Community & festivals",
+      "sourceCategories": "Christmas Events Winter Wonderland",
+      "price": "",
+      "isFree": false
     },
     {
       "id": "7d9b20d308c9767d",
