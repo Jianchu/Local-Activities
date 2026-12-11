@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-09T21:16:53-07:00",
+  "updatedAt": "2026-12-10T23:39:34-07:00",
   "timezone": "America/Vancouver",
   "sources": {
     "Surrey": {
-      "updatedAt": "2026-12-09T21:16:53-07:00",
+      "updatedAt": "2026-12-10T23:39:34-07:00",
       "status": "ok",
       "count": 101
     },
     "Richmond": {
-      "updatedAt": "2026-12-09T21:16:53-07:00",
+      "updatedAt": "2026-12-10T23:39:34-07:00",
       "status": "ok",
       "count": 11
     }
@@ -79,22 +79,6 @@
       "isFree": false
     },
     {
-      "id": "6f42278aa91615b1",
-      "city": "Surrey",
-      "title": "WinterFest at MOS",
-      "url": "https://www.surrey.ca/arts-culture/museum-of-surrey/whats-on/winterfest-mos",
-      "dateLabel": "December 9, 2026 - December 20, 2026",
-      "startDate": "2026-12-09",
-      "endDate": "2026-12-20",
-      "time": "Time not published — check event link",
-      "location": "17710 56a Ave, Surrey, BC",
-      "description": "Celebrate the magic of the holiday season at WinterFest at Museum of Surrey! Bring your family and friends for festive fun, creative activities and special experiences that bring our community together. From holiday traditions and Indigenous programming to hands-on crafts and sensory-friendly experiences, there are plenty of ways to make meaningful memories this season. Explore the WinterFest events November 21 – Christmas Tree Fest Get into the holiday spirit at Christmas Tree Fest! Vote for your favourite Christmas tree and enter for a chance to win a holiday prize. Participating businesses Auxiliary for BC Children’s Hospital Balance Real Estate Group Carol-Ann Photography Clover Hills Dental Clover Towing Cloverdale BIA Cloverdale District Chamber of Commerce Heritage Smiles Dental Historic Stewart Farm Honeybee Centre Katronis Real Estate Kwantlen Polytechnic University Naked Cake Company Nature and Nurture Academy Pillarstone Skin & Co Roots & Wings Montessori Preschool Sources: Life Skills Centre Splitz Gymnastics stɑl̓əw̓ Arts and Cultural Society Surrey Archives Surrey Association of Community Living Thrive Greenery and Gifts Turkey's Party Makers White Rock Gymnastics Athletics Society November 29 – Sensory Santa Meet Santa in a calm, sensory-friendly environment designed for neurodiverse children and their families. Enjoy a more comfortable and inclusive holiday experience together. December 5 – stɑl’əw̓ Craft Fair Celebrate Indigenous creativity and culture through Indigenous programming, and browse the artisan market for unique, handcrafted treasures. December 12 – Merry Makers Get creative with holiday crafts, search for Santa and his elves, and explore fun, hands-on STEAM activities for the whole family. Whether you're starting a new holiday tradition, discovering local artistry or enjoying creative activities with the kids, WinterFest offers something special for everyone. Make Museum of Surrey part of your holiday plans and celebrate the season with us! Thank you to our media sponsor Bell Media.",
-      "category": "Arts & culture",
-      "sourceCategories": "Cloverdale Children Festivals Museum of Surrey",
-      "price": "Free",
-      "isFree": true
-    },
-    {
       "id": "d79f881ba058976b",
       "city": "Richmond",
       "title": "42nd Street",
@@ -109,6 +93,22 @@
       "sourceCategories": "Christmas Events Theatre",
       "price": "",
       "isFree": false
+    },
+    {
+      "id": "664c60b2e756c74a",
+      "city": "Surrey",
+      "title": "WinterFest at MOS",
+      "url": "https://www.surrey.ca/arts-culture/museum-of-surrey/whats-on/winterfest-mos",
+      "dateLabel": "December 10, 2026 - December 20, 2026",
+      "startDate": "2026-12-10",
+      "endDate": "2026-12-20",
+      "time": "Time not published — check event link",
+      "location": "17710 56a Ave, Surrey, BC",
+      "description": "Celebrate the magic of the holiday season at WinterFest at Museum of Surrey! Bring your family and friends for festive fun, creative activities and special experiences that bring our community together. From holiday traditions and Indigenous programming to hands-on crafts and sensory-friendly experiences, there are plenty of ways to make meaningful memories this season. Explore the WinterFest events November 21 – Christmas Tree Fest Get into the holiday spirit at Christmas Tree Fest! Vote for your favourite Christmas tree and enter for a chance to win a holiday prize. Participating businesses Auxiliary for BC Children’s Hospital Balance Real Estate Group Carol-Ann Photography Clover Hills Dental Clover Towing Cloverdale BIA Cloverdale District Chamber of Commerce Heritage Smiles Dental Historic Stewart Farm Honeybee Centre Katronis Real Estate Kwantlen Polytechnic University Naked Cake Company Nature and Nurture Academy Pillarstone Skin & Co Roots & Wings Montessori Preschool Sources: Life Skills Centre Splitz Gymnastics stɑl̓əw̓ Arts and Cultural Society Surrey Archives Surrey Association of Community Living Thrive Greenery and Gifts Turkey's Party Makers White Rock Gymnastics Athletics Society November 29 – Sensory Santa Meet Santa in a calm, sensory-friendly environment designed for neurodiverse children and their families. Enjoy a more comfortable and inclusive holiday experience together. December 5 – stɑl’əw̓ Craft Fair Celebrate Indigenous creativity and culture through Indigenous programming, and browse the artisan market for unique, handcrafted treasures. December 12 – Merry Makers Get creative with holiday crafts, search for Santa and his elves, and explore fun, hands-on STEAM activities for the whole family. Whether you're starting a new holiday tradition, discovering local artistry or enjoying creative activities with the kids, WinterFest offers something special for everyone. Make Museum of Surrey part of your holiday plans and celebrate the season with us! Thank you to our media sponsor Bell Media.",
+      "category": "Arts & culture",
+      "sourceCategories": "Cloverdale Children Festivals Museum of Surrey",
+      "price": "Free",
+      "isFree": true
     },
     {
       "id": "2cd979b2c3073c0e",
@@ -888,7 +888,7 @@
       "endDate": "2027-01-20",
       "time": "11:00am - 12:00pm",
       "location": "Online",
-      "description": "Join us for free informative online sessions for seniors, their families and caregivers. As part of Surrey's Age Friendly Strategy for Seniors , these webinars feature guest presenters to provide resources to ensure Surrey's seniors are supported and can remain actively engaged and safe in our community. Upcoming webinars What is AI? January 20 at 11am-12pm The session provides a basic introduction to using common AI chatbots. It looks at Copilot, ChatGPT, and Gemini. It shows some of the risks, limitations, and advantages of using these tools. Register",
+      "description": "Join us for free informative online sessions for seniors, their families and caregivers. As part of Surrey's Age Friendly Strategy for Seniors , these webinars feature guest presenters to provide resources to ensure Surrey's seniors are supported and can remain actively engaged and safe in our community. Upcoming webinars What is AI? January 20 at 11am-12pm The session provides a basic introduction to using common AI chatbots. It looks at Copilot, ChatGPT, and Gemini. It shows some of the risks, limitations, and advantages of using these tools. Register Surrey's Memory Map February 17 at 11am-12pm Whether you are a long-time resident or newcomer to Surrey, everyone has a story to share. Join the session to learn about the Memory Map, an interactive online tool that explores under told Surrey history and invites users to share their own stories. There will be a step-by-step guide on how to access the website and submit memories. Register",
       "category": "Community & festivals",
       "sourceCategories": "Seniors",
       "price": "Free",
