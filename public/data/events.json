@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-10T23:39:34-07:00",
+  "updatedAt": "2026-12-11T23:36:29-07:00",
   "timezone": "America/Vancouver",
   "sources": {
     "Surrey": {
-      "updatedAt": "2026-12-10T23:39:34-07:00",
+      "updatedAt": "2026-12-11T23:36:29-07:00",
       "status": "ok",
       "count": 101
     },
     "Richmond": {
-      "updatedAt": "2026-12-10T23:39:34-07:00",
+      "updatedAt": "2026-12-11T23:36:29-07:00",
       "status": "ok",
-      "count": 11
+      "count": 12
     }
   },
   "events": [
@@ -95,22 +95,6 @@
       "isFree": false
     },
     {
-      "id": "664c60b2e756c74a",
-      "city": "Surrey",
-      "title": "WinterFest at MOS",
-      "url": "https://www.surrey.ca/arts-culture/museum-of-surrey/whats-on/winterfest-mos",
-      "dateLabel": "December 10, 2026 - December 20, 2026",
-      "startDate": "2026-12-10",
-      "endDate": "2026-12-20",
-      "time": "Time not published — check event link",
-      "location": "17710 56a Ave, Surrey, BC",
-      "description": "Celebrate the magic of the holiday season at WinterFest at Museum of Surrey! Bring your family and friends for festive fun, creative activities and special experiences that bring our community together. From holiday traditions and Indigenous programming to hands-on crafts and sensory-friendly experiences, there are plenty of ways to make meaningful memories this season. Explore the WinterFest events November 21 – Christmas Tree Fest Get into the holiday spirit at Christmas Tree Fest! Vote for your favourite Christmas tree and enter for a chance to win a holiday prize. Participating businesses Auxiliary for BC Children’s Hospital Balance Real Estate Group Carol-Ann Photography Clover Hills Dental Clover Towing Cloverdale BIA Cloverdale District Chamber of Commerce Heritage Smiles Dental Historic Stewart Farm Honeybee Centre Katronis Real Estate Kwantlen Polytechnic University Naked Cake Company Nature and Nurture Academy Pillarstone Skin & Co Roots & Wings Montessori Preschool Sources: Life Skills Centre Splitz Gymnastics stɑl̓əw̓ Arts and Cultural Society Surrey Archives Surrey Association of Community Living Thrive Greenery and Gifts Turkey's Party Makers White Rock Gymnastics Athletics Society November 29 – Sensory Santa Meet Santa in a calm, sensory-friendly environment designed for neurodiverse children and their families. Enjoy a more comfortable and inclusive holiday experience together. December 5 – stɑl’əw̓ Craft Fair Celebrate Indigenous creativity and culture through Indigenous programming, and browse the artisan market for unique, handcrafted treasures. December 12 – Merry Makers Get creative with holiday crafts, search for Santa and his elves, and explore fun, hands-on STEAM activities for the whole family. Whether you're starting a new holiday tradition, discovering local artistry or enjoying creative activities with the kids, WinterFest offers something special for everyone. Make Museum of Surrey part of your holiday plans and celebrate the season with us! Thank you to our media sponsor Bell Media.",
-      "category": "Arts & culture",
-      "sourceCategories": "Cloverdale Children Festivals Museum of Surrey",
-      "price": "Free",
-      "isFree": true
-    },
-    {
       "id": "2cd979b2c3073c0e",
       "city": "Surrey",
       "title": "Karaoke Nights",
@@ -175,6 +159,22 @@
       "isFree": false
     },
     {
+      "id": "79524d7f362791dd",
+      "city": "Surrey",
+      "title": "WinterFest at MOS",
+      "url": "https://www.surrey.ca/arts-culture/museum-of-surrey/whats-on/winterfest-mos",
+      "dateLabel": "December 11, 2026 - December 20, 2026",
+      "startDate": "2026-12-11",
+      "endDate": "2026-12-20",
+      "time": "Time not published — check event link",
+      "location": "17710 56a Ave, Surrey, BC",
+      "description": "Celebrate the magic of the holiday season at WinterFest at Museum of Surrey! Bring your family and friends for festive fun, creative activities and special experiences that bring our community together. From holiday traditions and Indigenous programming to hands-on crafts and sensory-friendly experiences, there are plenty of ways to make meaningful memories this season. Explore the WinterFest events November 21 – Christmas Tree Fest Get into the holiday spirit at Christmas Tree Fest! Vote for your favourite Christmas tree and enter for a chance to win a holiday prize. Participating businesses Auxiliary for BC Children’s Hospital Balance Real Estate Group Carol-Ann Photography Clover Hills Dental Clover Towing Cloverdale BIA Cloverdale District Chamber of Commerce Heritage Smiles Dental Historic Stewart Farm Honeybee Centre Katronis Real Estate Kwantlen Polytechnic University Naked Cake Company Nature and Nurture Academy Pillarstone Skin & Co Roots & Wings Montessori Preschool Sources: Life Skills Centre Splitz Gymnastics stɑl̓əw̓ Arts and Cultural Society Surrey Archives Surrey Association of Community Living Thrive Greenery and Gifts Turkey's Party Makers White Rock Gymnastics Athletics Society November 29 – Sensory Santa Meet Santa in a calm, sensory-friendly environment designed for neurodiverse children and their families. Enjoy a more comfortable and inclusive holiday experience together. December 5 – stɑl’əw̓ Craft Fair Celebrate Indigenous creativity and culture through Indigenous programming, and browse the artisan market for unique, handcrafted treasures. December 12 – Merry Makers Get creative with holiday crafts, search for Santa and his elves, and explore fun, hands-on STEAM activities for the whole family. Whether you're starting a new holiday tradition, discovering local artistry or enjoying creative activities with the kids, WinterFest offers something special for everyone. Make Museum of Surrey part of your holiday plans and celebrate the season with us! Thank you to our media sponsor Bell Media.",
+      "category": "Arts & culture",
+      "sourceCategories": "Cloverdale Children Festivals Museum of Surrey",
+      "price": "Free",
+      "isFree": true
+    },
+    {
       "id": "7d9b20d308c9767d",
       "city": "Surrey",
       "title": "Engage with Artist in Residence Mariel Nelms",
@@ -203,6 +203,22 @@
       "description": "A little something for you Christmas gifts... they don’t make ‘em like they used to. Homemade that is! See what Victorians put under the tree and how they made them in a free afternoon of homespun creations. Tour & Explore: Walk through the beautifully decorated farmhouse and take on a Victorian Christmas Scavenger Hunt. Even see a display of historic homemade gifts and browse the Eatons catalogue (think Victorian online shopping). Kitchen Treats & Demos: See a live chestnut roasting demonstration, taste a mini cookie and learn to make popcorn strings and decorative pomanders. Holiday Crafting: Head to Stewart Hall to create your own yarn hat ornament. Festive Extras: Sip a coffee or tea and check out the gift shop in the Welcome Centre. Finish your visit at the holiday photo opp in the barn. Additional holiday dates Can't make Homemade Holidays? The Christmas events at Historic Stewart Farm are bountiful! Mark your calendar for: Deck The Halls | December 5 & 6 from 12-4:30pm Victorian Christmas Evening | December 5 from 4-7pm Spectral Stories: A Christmas Carol | December 11 from Time: 6:30-7:30pm & 8-9pm | Registration required | $29.50/ person | 19+ Let's Celebrate | December 19 & 20 from 12-4:30pm",
       "category": "Arts & culture",
       "sourceCategories": "South Surrey Arts & Culture Heritage Stewart Farm",
+      "price": "Free",
+      "isFree": true
+    },
+    {
+      "id": "6256b63ca0dada07",
+      "city": "Richmond",
+      "title": "Justice for Jacky Liang – A Community Candlelight Vigil",
+      "url": "https://www.richmond.ca/culture/calendar/search/Event.aspx?EventID=19209",
+      "dateLabel": "Saturday, Dec 12, 2026",
+      "startDate": "2026-12-12",
+      "endDate": "2026-12-12",
+      "time": "3:00-5:00pm",
+      "location": "100 - 7700 Minoru Gate",
+      "description": "Join the Richmond and Metro Vancouver community for a peaceful candlelight vigil in memory of Jacky Liang. This gathering aims to honour Jacky's memory, call for justice and accountability and raise awareness about the importance of community safety. The event will include community remarks, a moment of silence and a candlelight remembrance using LED candles. This is a peaceful, inclusive and non-partisan gathering. People of all backgrounds are welcome. The event is not directed against any ethnic or cultural group. Our message is simple: say no to violence, stand for justice and support a safer community for everyone. Organized by Action For Public Voice (APV), in partnership with Canadian Community Alliance (CBCS). More Information This event is for All Ages. This is an accessible site. Free",
+      "category": "Community & festivals",
+      "sourceCategories": "Special Events - General Social / Community Event",
       "price": "Free",
       "isFree": true
     },
@@ -1183,13 +1199,13 @@
       "isFree": true
     },
     {
-      "id": "1bd2214510e4bd71",
+      "id": "a9f48bbf3f10c6ad",
       "city": "Surrey",
       "title": "Lunar New Year at Museum of Surrey",
       "url": "https://www.surrey.ca/arts-culture/museum-of-surrey/whats-on/lunar-new-year-museum-of-surrey",
-      "dateLabel": "February 21, 2027",
-      "startDate": "2027-02-21",
-      "endDate": "2027-02-21",
+      "dateLabel": "February 20, 2027",
+      "startDate": "2027-02-20",
+      "endDate": "2027-02-20",
       "time": "1:00pm - 4:00pm",
       "location": "17710 56A Avenue, Surrey, BC",
       "description": "Welcome the Year of the Fire Goat at Museum of Surrey! In partnership with Chinese Village Club, this free event offers an excellent opportunity to learn more about the Lunar New Year as well as Chinese, Korean, and Vietnamese cultures. Interested in partnering with us? Please contact our Communications Coordinator, Athenas Angulo, at [email protected] to discuss sponsorship opportunities.",
