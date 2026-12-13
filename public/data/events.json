@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-11T23:36:29-07:00",
+  "updatedAt": "2026-12-12T22:15:58-07:00",
   "timezone": "America/Vancouver",
   "sources": {
     "Surrey": {
-      "updatedAt": "2026-12-11T23:36:29-07:00",
+      "updatedAt": "2026-12-12T22:15:58-07:00",
       "status": "ok",
-      "count": 101
+      "count": 98
     },
     "Richmond": {
-      "updatedAt": "2026-12-11T23:36:29-07:00",
+      "updatedAt": "2026-12-12T22:15:58-07:00",
       "status": "ok",
       "count": 12
     }
@@ -95,54 +95,6 @@
       "isFree": false
     },
     {
-      "id": "2cd979b2c3073c0e",
-      "city": "Surrey",
-      "title": "Karaoke Nights",
-      "url": "https://www.surrey.ca/news-events/events/karaoke-nights",
-      "dateLabel": "December 11, 2026",
-      "startDate": "2026-12-11",
-      "endDate": "2026-12-11",
-      "time": "6:00pm - 8:00pm",
-      "location": "Clayton Community Centre, 7155 187A Street, Surrey, BC",
-      "description": "Sing your heart out at our free monthly karaoke night! Step into the spotlight and enjoy an evening of music and fun in our state-of-the-art Performing Arts Theatre.",
-      "category": "Arts & culture",
-      "sourceCategories": "Cloverdale Arts & Culture Community Art",
-      "price": "Free",
-      "isFree": true
-    },
-    {
-      "id": "b013d5f15ef92ad9",
-      "city": "Surrey",
-      "title": "Spectral Stories: A Christmas Carol",
-      "url": "https://www.surrey.ca/news-events/events/spectral-stories-christmas-carol",
-      "dateLabel": "December 11, 2026",
-      "startDate": "2026-12-11",
-      "endDate": "2026-12-11",
-      "time": "Time not published — check event link",
-      "location": "Historic Stewart Farm, 13723 Crescent Road, Surrey, BC",
-      "description": "A magical winter night Gather close as The Re-enactors bring a timeless Charles Dickens classic to life, filling the trimmed farmhouse with seasonal drama and holiday charm. Embrace the festive glow of Victorian Christmas where holiday spirits come alive in this dramatic reading. Cradle a steaming cup of aromatic, spiced mulled wine to keep the evening chill at bay and indulge in traditional figgy pudding. For ages 19+. Presented by Historic Stewart Farm and The Re-enactors . Reading times 6:30-7:30pm 8-9pm Get your tickets before they sell out! Call 604-501-5100 or purchase online. Tickets for the 6:30-7:30pm session Tickets for the 8-9pm session",
-      "category": "Arts & culture",
-      "sourceCategories": "South Surrey Arts & Culture Heritage Stewart Farm",
-      "price": "$29.50 per person",
-      "isFree": false
-    },
-    {
-      "id": "3255e650c069773a",
-      "city": "Surrey",
-      "title": "Sugar Plum Skate at Civic Plaza",
-      "url": "https://www.surrey.ca/news-events/events/sugar-plum-skate-civic-plaza",
-      "dateLabel": "December 11, 2026",
-      "startDate": "2026-12-11",
-      "endDate": "2026-12-11",
-      "time": "3:30pm - 8:00pm",
-      "location": "Surrey Civic Plaza, 13450 104 Ave, Surrey, BC",
-      "description": "Bring your skates to enjoy free outdoor skating under the covered ice rink or rent skates for $5 a pair. Enjoy a bright, festive atmosphere, free activities and live music. Relax and warm up with drinks and snacks for purchase from the on-site cafe. Join us Friday for facepainting and fun DJ remixes and holiday covers, and on Saturday, enjoy free hot chocolate for the first 100 skaters (beginning at 4:45pm) and other festive activities brought to you by the Downtown Surrey Business Improvement Association . This weekend’s highlights under the tent Friday, December 11, 3:30-8:00pm Live Music: DJ remixes and holiday classic covers by Aidan Farrell Facepainting Saturday, December 12, 4:00-8:30pm Brought to you by the Downtown Surrey Business Improvement Association. FREE hot chocolate for up to 100 skaters, (beginning at 4:45pm) Skating Sugar Plum Fairy Nutcracker themed craft and coloring",
-      "category": "Sports & wellness",
-      "sourceCategories": "Whalley and City Centre Civic Plaza Recreation",
-      "price": "Free",
-      "isFree": true
-    },
-    {
       "id": "1fbdb7c322e95c16",
       "city": "Richmond",
       "title": "Winter Wonderland Public Skating",
@@ -157,22 +109,6 @@
       "sourceCategories": "Christmas Events Winter Wonderland",
       "price": "",
       "isFree": false
-    },
-    {
-      "id": "79524d7f362791dd",
-      "city": "Surrey",
-      "title": "WinterFest at MOS",
-      "url": "https://www.surrey.ca/arts-culture/museum-of-surrey/whats-on/winterfest-mos",
-      "dateLabel": "December 11, 2026 - December 20, 2026",
-      "startDate": "2026-12-11",
-      "endDate": "2026-12-20",
-      "time": "Time not published — check event link",
-      "location": "17710 56a Ave, Surrey, BC",
-      "description": "Celebrate the magic of the holiday season at WinterFest at Museum of Surrey! Bring your family and friends for festive fun, creative activities and special experiences that bring our community together. From holiday traditions and Indigenous programming to hands-on crafts and sensory-friendly experiences, there are plenty of ways to make meaningful memories this season. Explore the WinterFest events November 21 – Christmas Tree Fest Get into the holiday spirit at Christmas Tree Fest! Vote for your favourite Christmas tree and enter for a chance to win a holiday prize. Participating businesses Auxiliary for BC Children’s Hospital Balance Real Estate Group Carol-Ann Photography Clover Hills Dental Clover Towing Cloverdale BIA Cloverdale District Chamber of Commerce Heritage Smiles Dental Historic Stewart Farm Honeybee Centre Katronis Real Estate Kwantlen Polytechnic University Naked Cake Company Nature and Nurture Academy Pillarstone Skin & Co Roots & Wings Montessori Preschool Sources: Life Skills Centre Splitz Gymnastics stɑl̓əw̓ Arts and Cultural Society Surrey Archives Surrey Association of Community Living Thrive Greenery and Gifts Turkey's Party Makers White Rock Gymnastics Athletics Society November 29 – Sensory Santa Meet Santa in a calm, sensory-friendly environment designed for neurodiverse children and their families. Enjoy a more comfortable and inclusive holiday experience together. December 5 – stɑl’əw̓ Craft Fair Celebrate Indigenous creativity and culture through Indigenous programming, and browse the artisan market for unique, handcrafted treasures. December 12 – Merry Makers Get creative with holiday crafts, search for Santa and his elves, and explore fun, hands-on STEAM activities for the whole family. Whether you're starting a new holiday tradition, discovering local artistry or enjoying creative activities with the kids, WinterFest offers something special for everyone. Make Museum of Surrey part of your holiday plans and celebrate the season with us! Thank you to our media sponsor Bell Media.",
-      "category": "Arts & culture",
-      "sourceCategories": "Cloverdale Children Festivals Museum of Surrey",
-      "price": "Free",
-      "isFree": true
     },
     {
       "id": "7d9b20d308c9767d",
@@ -255,22 +191,6 @@
       "isFree": true
     },
     {
-      "id": "3fd39a6a8596eee4",
-      "city": "Surrey",
-      "title": "Sugar Plum Skate at Civic Plaza",
-      "url": "https://www.surrey.ca/news-events/events/sugar-plum-skate-civic-plaza",
-      "dateLabel": "December 12, 2026",
-      "startDate": "2026-12-12",
-      "endDate": "2026-12-12",
-      "time": "4:00pm - 8:30pm",
-      "location": "Surrey Civic Plaza, 13450 104 Ave, Surrey, BC",
-      "description": "Bring your skates to enjoy free outdoor skating under the covered ice rink or rent skates for $5 a pair. Enjoy a bright, festive atmosphere, free activities and live music. Relax and warm up with drinks and snacks for purchase from the on-site cafe. Join us Friday for facepainting and fun DJ remixes and holiday covers, and on Saturday, enjoy free hot chocolate for the first 100 skaters (beginning at 4:45pm) and other festive activities brought to you by the Downtown Surrey Business Improvement Association . This weekend’s highlights under the tent Friday, December 11, 3:30-8:00pm Live Music: DJ remixes and holiday classic covers by Aidan Farrell Facepainting Saturday, December 12, 4:00-8:30pm Brought to you by the Downtown Surrey Business Improvement Association. FREE hot chocolate for up to 100 skaters, (beginning at 4:45pm) Skating Sugar Plum Fairy Nutcracker themed craft and coloring",
-      "category": "Sports & wellness",
-      "sourceCategories": "Whalley and City Centre Civic Plaza Recreation",
-      "price": "Free",
-      "isFree": true
-    },
-    {
       "id": "8bee0798f6ec12a4",
       "city": "Surrey",
       "title": "Surrey Youth Stewardship Squad",
@@ -300,6 +220,22 @@
       "category": "Sports & wellness",
       "sourceCategories": "Cloverdale Recreation",
       "price": "$5.25 per person. Free with an Annual Recreation Pass . Rent skates for $3.75 and a helmet for $2.00 when you arrive. We expect high demand for rentals, so bring your own equipment if possible.",
+      "isFree": true
+    },
+    {
+      "id": "77eb69143aad1da4",
+      "city": "Surrey",
+      "title": "WinterFest at MOS",
+      "url": "https://www.surrey.ca/arts-culture/museum-of-surrey/whats-on/winterfest-mos",
+      "dateLabel": "December 12, 2026 - December 20, 2026",
+      "startDate": "2026-12-12",
+      "endDate": "2026-12-20",
+      "time": "Time not published — check event link",
+      "location": "17710 56a Ave, Surrey, BC",
+      "description": "Celebrate the magic of the holiday season at WinterFest at Museum of Surrey! Bring your family and friends for festive fun, creative activities and special experiences that bring our community together. From holiday traditions and Indigenous programming to hands-on crafts and sensory-friendly experiences, there are plenty of ways to make meaningful memories this season. Explore the WinterFest events November 21 – Christmas Tree Fest Get into the holiday spirit at Christmas Tree Fest! Vote for your favourite Christmas tree and enter for a chance to win a holiday prize. Participating businesses Auxiliary for BC Children’s Hospital Balance Real Estate Group Carol-Ann Photography Clover Hills Dental Clover Towing Cloverdale BIA Cloverdale District Chamber of Commerce Heritage Smiles Dental Historic Stewart Farm Honeybee Centre Katronis Real Estate Kwantlen Polytechnic University Naked Cake Company Nature and Nurture Academy Pillarstone Skin & Co Roots & Wings Montessori Preschool Sources: Life Skills Centre Splitz Gymnastics stɑl̓əw̓ Arts and Cultural Society Surrey Archives Surrey Association of Community Living Thrive Greenery and Gifts Turkey's Party Makers White Rock Gymnastics Athletics Society November 29 – Sensory Santa Meet Santa in a calm, sensory-friendly environment designed for neurodiverse children and their families. Enjoy a more comfortable and inclusive holiday experience together. December 5 – stɑl’əw̓ Craft Fair Celebrate Indigenous creativity and culture through Indigenous programming, and browse the artisan market for unique, handcrafted treasures. December 12 – Merry Makers Get creative with holiday crafts, search for Santa and his elves, and explore fun, hands-on STEAM activities for the whole family. Whether you're starting a new holiday tradition, discovering local artistry or enjoying creative activities with the kids, WinterFest offers something special for everyone. Make Museum of Surrey part of your holiday plans and celebrate the season with us! Thank you to our media sponsor Bell Media.",
+      "category": "Arts & culture",
+      "sourceCategories": "Cloverdale Children Festivals Museum of Surrey",
+      "price": "Free",
       "isFree": true
     },
     {
