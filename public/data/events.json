@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-15T23:38:40-07:00",
+  "updatedAt": "2026-12-16T14:49:30-07:00",
   "timezone": "America/Vancouver",
   "sources": {
     "Surrey": {
-      "updatedAt": "2026-12-15T23:38:40-07:00",
+      "updatedAt": "2026-12-16T14:49:30-07:00",
       "status": "ok",
       "count": 92
     },
     "Richmond": {
-      "updatedAt": "2026-12-15T23:38:40-07:00",
+      "updatedAt": "2026-12-16T14:49:30-07:00",
       "status": "ok",
       "count": 10
     }
@@ -109,22 +109,6 @@
       "sourceCategories": "Christmas Events Winter Wonderland",
       "price": "",
       "isFree": false
-    },
-    {
-      "id": "e58f0cda0ab9d8a8",
-      "city": "Richmond",
-      "title": "Deconstructed Dreams & Digital Relics – Art by Quinton Qiu",
-      "url": "https://www.richmond.ca/culture/calendar/search/Event.aspx?EventID=19200",
-      "dateLabel": "Tuesday, Dec 15, 2026 Friday, Jan 22, 2027",
-      "startDate": "2026-12-15",
-      "endDate": "2027-01-22",
-      "time": "(Note: Exhibition closed from Dec 24, 2026-Jan 3, 2027) Hours: Mon-Fri, 11:00am-5:00pm (or by appointment)",
-      "location": "4211 No. 3 Road",
-      "description": "Opening on December 15, 2026, the exhibition invites viewers into an evocative visual landscape where the boundaries between ancient tradition, pop-culture iconography and speculative futures dissolve. Featuring a striking new series of paintings, the exhibition expands upon Qiu’s ongoing investigation into social phenomena within our consumer-driven, modern era. Best known for his critical explorations through performance, illustration and media installation, Qiu brings his intellectual depth to the medium of painting. His works construct a deeply imaginative realm populated by hypothetical figures such as wanderers, drifters, or scavengers in an ambiguous mixture of emotions: reflection, relaxation, meditation and inner peace.. Through these figures, Qiu connects the details of everyday life with broader systems of energy and power. The new series brings this tension to life through vivid mood, colour and symbolism, moving from the cool, contemplative blues of urban alienation and digital escapism to the fiery, high-tech apocalyptic energy of mythologies clashing with industrial machinery. Together, these paintings act as both relics of a digital tomorrow and mirrors of our contemporary reality, inviting viewers to rethink how we navigate everyday life, memory, and the systems around us. Artist Talk: Tue, Dec 15, 6:00-7:00pm Register at https://qiutalk.eventbrite.ca. Opening Reception Tue, Dec 15, 7:00-9:00pm Registration not required but appreciated: https://qiuopening.eventbrite.ca Parking: Free parking is available only on the south side of the building. Please do not park on the north side. More Information This event is for All Ages. This is not an accessible site. https://qiutalk.eventbrite.ca https://qiuopening.eventbrite.ca",
-      "category": "Arts & culture",
-      "sourceCategories": "Gallery & Museum Art",
-      "price": "Free",
-      "isFree": true
     },
     {
       "id": "3cefe45778005c3c",
@@ -557,6 +541,22 @@
       "sourceCategories": "Meetings / Conventions / Lectures / Workshops Trade Shows",
       "price": "",
       "isFree": false
+    },
+    {
+      "id": "9f9d3e29da0319a6",
+      "city": "Richmond",
+      "title": "Orcas: Our Shared Future – A Travelling Exhibit from the Royal BC Museum",
+      "url": "https://www.richmond.ca/culture/calendar/search/Event.aspx?EventID=19213",
+      "dateLabel": "Saturday, Jan 09, 2027 - Sunday, May 30, 2027",
+      "startDate": "2027-01-09",
+      "endDate": "2027-05-30",
+      "time": "9:00am-5:00pm",
+      "location": "11851 Westminster Hwy",
+      "description": "Discover the amazing world of orcas at the Richmond Nature House. Explore the fascinating relationship between people and orcas, trace our shared histories and learn about the challenges these iconic marine mammals face today. This engaging, family-friendly travelling exhibit offers something for visitors of all ages. More Information This event is for All Ages. This is an accessible site. By Donation",
+      "category": "Arts & culture",
+      "sourceCategories": "Gallery & Museum Other Public Exhibits",
+      "price": "Free",
+      "isFree": true
     },
     {
       "id": "c231e5a6d335a9c0",
