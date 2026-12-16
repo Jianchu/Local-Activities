@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-15T03:52:30-07:00",
+  "updatedAt": "2026-12-15T23:38:40-07:00",
   "timezone": "America/Vancouver",
   "sources": {
     "Surrey": {
-      "updatedAt": "2026-12-15T03:52:30-07:00",
+      "updatedAt": "2026-12-15T23:38:40-07:00",
       "status": "ok",
       "count": 92
     },
     "Richmond": {
-      "updatedAt": "2026-12-15T03:52:30-07:00",
+      "updatedAt": "2026-12-15T23:38:40-07:00",
       "status": "ok",
       "count": 10
     }
