@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-16T14:49:30-07:00",
+  "updatedAt": "2026-12-17T11:29:38-07:00",
   "timezone": "America/Vancouver",
   "sources": {
     "Surrey": {
-      "updatedAt": "2026-12-16T14:49:30-07:00",
+      "updatedAt": "2026-12-17T11:29:38-07:00",
       "status": "ok",
-      "count": 92
+      "count": 99
     },
     "Richmond": {
-      "updatedAt": "2026-12-16T14:49:30-07:00",
+      "updatedAt": "2026-12-17T11:29:38-07:00",
       "status": "ok",
       "count": 10
     }
@@ -109,22 +109,6 @@
       "sourceCategories": "Christmas Events Winter Wonderland",
       "price": "",
       "isFree": false
-    },
-    {
-      "id": "3cefe45778005c3c",
-      "city": "Surrey",
-      "title": "Surrey Jazz Nights Presents: Pacfic Jazz Collective",
-      "url": "https://www.surrey.ca/news-events/events/surrey-jazz-nights-presents-pacfic-jazz-collective",
-      "dateLabel": "December 16, 2026",
-      "startDate": "2026-12-16",
-      "endDate": "2026-12-16",
-      "time": "6:30pm - 7:30pm",
-      "location": "Blenz Coffee (Sullivan Heights), 14330 64 Ave, Unit #108, Surrey, BC",
-      "description": "Pacific Jazz Collective is a modern vocal jazz group made up of multi-instrumentalists and educators Amber Tsang (soprano), Sofia Avelino (alto), Hayley Bennett (alto), Greg Dent (tenor), and Cam Henderson (bass). This group met through Capilano University’s Jazz Studies Program, and found shared inspiration from artists like The Real Group, New York Voices, Astrud Gilberto, Samara Joy, and The Singers Unlimited. Listeners can expect to hear high-flying bebop and swing era inspired music as well as original arrangements blending vocal jazz and elements of contemporary big band. PJC brings a fresh, playful, and swinging atmosphere in performance that all audiences can enjoy. Learn more",
-      "category": "Community & festivals",
-      "sourceCategories": "Newton Community-Hosted",
-      "price": "Free/Pay what you may",
-      "isFree": true
     },
     {
       "id": "da243d26e36f861d",
@@ -399,16 +383,32 @@
       "isFree": false
     },
     {
-      "id": "e1878dafd99f906b",
+      "id": "6a79eda522a763a6",
       "city": "Surrey",
       "title": "Game Night at Skating at Civic Plaza",
       "url": "https://www.surrey.ca/news-events/events/game-night-skating-civic-plaza",
-      "dateLabel": "December 25, 2026 - December 30, 2026",
+      "dateLabel": "December 25, 2026",
       "startDate": "2026-12-25",
-      "endDate": "2026-12-30",
-      "time": "Time not published — check event link",
+      "endDate": "2026-12-25",
+      "time": "12:00pm - 4:00pm",
       "location": "13450 104 Ave, Surrey, BC",
-      "description": "Bring your skates to enjoy free outdoor skating under the covered ice rink, or rent skates for $5 a pair. Enjoy a bright, festive atmosphere and free games and activities. Relax and warm up with drinks and snacks for purchase from the on-site cafe. This week's highlights Giant Lite Brite 4-Player Pac-Man Board games Mini golf",
+      "description": "Bring your skates to enjoy free outdoor skating under the covered ice rink, or rent skates for $5 a pair. Enjoy a bright, festive atmosphere and free games and activities. Relax and warm up with drinks and snacks for purchase from the on-site cafe. This week's highlights Giant Lite Brite 4-Player Pac-Man Board games Mini golf Please note: On Christmas Day (December 25) and Boxing Day (December 26), the tent opens at 12pm and free public skating is from 1-4pm. From December 27-30, the tent opens at 11am and skating runs from 12-9pm. Visit surrey.ca/plazaskating for holiday and winter break hours.",
+      "category": "Sports & wellness",
+      "sourceCategories": "Whalley and City Centre Civic Plaza Recreation",
+      "price": "Free",
+      "isFree": true
+    },
+    {
+      "id": "ee67064f9ebbe57e",
+      "city": "Surrey",
+      "title": "Game Night at Skating at Civic Plaza",
+      "url": "https://www.surrey.ca/news-events/events/game-night-skating-civic-plaza",
+      "dateLabel": "December 26, 2026",
+      "startDate": "2026-12-26",
+      "endDate": "2026-12-26",
+      "time": "12:00pm - 4:00pm",
+      "location": "13450 104 Ave, Surrey, BC",
+      "description": "Bring your skates to enjoy free outdoor skating under the covered ice rink, or rent skates for $5 a pair. Enjoy a bright, festive atmosphere and free games and activities. Relax and warm up with drinks and snacks for purchase from the on-site cafe. This week's highlights Giant Lite Brite 4-Player Pac-Man Board games Mini golf Please note: On Christmas Day (December 25) and Boxing Day (December 26), the tent opens at 12pm and free public skating is from 1-4pm. From December 27-30, the tent opens at 11am and skating runs from 12-9pm. Visit surrey.ca/plazaskating for holiday and winter break hours.",
       "category": "Sports & wellness",
       "sourceCategories": "Whalley and City Centre Civic Plaza Recreation",
       "price": "Free",
@@ -447,6 +447,22 @@
       "isFree": false
     },
     {
+      "id": "1ede1f801fb931ac",
+      "city": "Surrey",
+      "title": "Game Night at Skating at Civic Plaza",
+      "url": "https://www.surrey.ca/news-events/events/game-night-skating-civic-plaza",
+      "dateLabel": "December 27, 2026",
+      "startDate": "2026-12-27",
+      "endDate": "2026-12-27",
+      "time": "11:00am - 9:00pm",
+      "location": "13450 104 Ave, Surrey, BC",
+      "description": "Bring your skates to enjoy free outdoor skating under the covered ice rink, or rent skates for $5 a pair. Enjoy a bright, festive atmosphere and free games and activities. Relax and warm up with drinks and snacks for purchase from the on-site cafe. This week's highlights Giant Lite Brite 4-Player Pac-Man Board games Mini golf Please note: On Christmas Day (December 25) and Boxing Day (December 26), the tent opens at 12pm and free public skating is from 1-4pm. From December 27-30, the tent opens at 11am and skating runs from 12-9pm. Visit surrey.ca/plazaskating for holiday and winter break hours.",
+      "category": "Sports & wellness",
+      "sourceCategories": "Whalley and City Centre Civic Plaza Recreation",
+      "price": "Free",
+      "isFree": true
+    },
+    {
       "id": "27ec363965bbfaf9",
       "city": "Surrey",
       "title": "Jack and the Beanstalk",
@@ -461,6 +477,54 @@
       "sourceCategories": "Whalley and City Centre Community-Hosted",
       "price": "$18.75-38.75",
       "isFree": false
+    },
+    {
+      "id": "c6a8e50ba26c9b89",
+      "city": "Surrey",
+      "title": "Game Night at Skating at Civic Plaza",
+      "url": "https://www.surrey.ca/news-events/events/game-night-skating-civic-plaza",
+      "dateLabel": "December 28, 2026",
+      "startDate": "2026-12-28",
+      "endDate": "2026-12-28",
+      "time": "11:00am - 9:00pm",
+      "location": "13450 104 Ave, Surrey, BC",
+      "description": "Bring your skates to enjoy free outdoor skating under the covered ice rink, or rent skates for $5 a pair. Enjoy a bright, festive atmosphere and free games and activities. Relax and warm up with drinks and snacks for purchase from the on-site cafe. This week's highlights Giant Lite Brite 4-Player Pac-Man Board games Mini golf Please note: On Christmas Day (December 25) and Boxing Day (December 26), the tent opens at 12pm and free public skating is from 1-4pm. From December 27-30, the tent opens at 11am and skating runs from 12-9pm. Visit surrey.ca/plazaskating for holiday and winter break hours.",
+      "category": "Sports & wellness",
+      "sourceCategories": "Whalley and City Centre Civic Plaza Recreation",
+      "price": "Free",
+      "isFree": true
+    },
+    {
+      "id": "465f2509c5a3e244",
+      "city": "Surrey",
+      "title": "Game Night at Skating at Civic Plaza",
+      "url": "https://www.surrey.ca/news-events/events/game-night-skating-civic-plaza",
+      "dateLabel": "December 29, 2026",
+      "startDate": "2026-12-29",
+      "endDate": "2026-12-29",
+      "time": "11:00am - 9:00pm",
+      "location": "13450 104 Ave, Surrey, BC",
+      "description": "Bring your skates to enjoy free outdoor skating under the covered ice rink, or rent skates for $5 a pair. Enjoy a bright, festive atmosphere and free games and activities. Relax and warm up with drinks and snacks for purchase from the on-site cafe. This week's highlights Giant Lite Brite 4-Player Pac-Man Board games Mini golf Please note: On Christmas Day (December 25) and Boxing Day (December 26), the tent opens at 12pm and free public skating is from 1-4pm. From December 27-30, the tent opens at 11am and skating runs from 12-9pm. Visit surrey.ca/plazaskating for holiday and winter break hours.",
+      "category": "Sports & wellness",
+      "sourceCategories": "Whalley and City Centre Civic Plaza Recreation",
+      "price": "Free",
+      "isFree": true
+    },
+    {
+      "id": "03e1e3397d025530",
+      "city": "Surrey",
+      "title": "Game Night at Skating at Civic Plaza",
+      "url": "https://www.surrey.ca/news-events/events/game-night-skating-civic-plaza",
+      "dateLabel": "December 30, 2026",
+      "startDate": "2026-12-30",
+      "endDate": "2026-12-30",
+      "time": "11:00am - 9:00pm",
+      "location": "13450 104 Ave, Surrey, BC",
+      "description": "Bring your skates to enjoy free outdoor skating under the covered ice rink, or rent skates for $5 a pair. Enjoy a bright, festive atmosphere and free games and activities. Relax and warm up with drinks and snacks for purchase from the on-site cafe. This week's highlights Giant Lite Brite 4-Player Pac-Man Board games Mini golf Please note: On Christmas Day (December 25) and Boxing Day (December 26), the tent opens at 12pm and free public skating is from 1-4pm. From December 27-30, the tent opens at 11am and skating runs from 12-9pm. Visit surrey.ca/plazaskating for holiday and winter break hours.",
+      "category": "Sports & wellness",
+      "sourceCategories": "Whalley and City Centre Civic Plaza Recreation",
+      "price": "Free",
+      "isFree": true
     },
     {
       "id": "3ba07a459616965c",
@@ -495,6 +559,22 @@
       "isFree": false
     },
     {
+      "id": "5865839a375e121a",
+      "city": "Surrey",
+      "title": "New Year Skating at Civic Plaza",
+      "url": "https://www.surrey.ca/news-events/events/new-year-skating-civic-plaza",
+      "dateLabel": "January 1, 2027",
+      "startDate": "2027-01-01",
+      "endDate": "2027-01-01",
+      "time": "12:00pm - 4:00pm",
+      "location": "Surrey Civic Plaza, 13450 104 Ave, Surrey, BC",
+      "description": "Bring your skates to enjoy free outdoor skating under the covered ice rink, or rent skates for $5 a pair. Enjoy a bright, festive atmosphere, free activities and live music. Relax and warm up with drinks and snacks for purchase from the on-site cafe. This weekend's highlights Alpine snowboarder game Arcade basketball Mini golf Live DJ on Saturday, January 2 from 5:30-8:00pm Please note: On New Year’s Day (January 1), the tent opens at 12pm and free public skating is from 1-4pm. On January 2, the tent opens at 11am and skating runs from 12-9pm. Visit surrey.ca/plazaskating for holiday and winter break hours.",
+      "category": "Sports & wellness",
+      "sourceCategories": "Whalley and City Centre Civic Plaza Recreation",
+      "price": "Free",
+      "isFree": true
+    },
+    {
       "id": "121cb084d3971ff9",
       "city": "Richmond",
       "title": "New Year's Day Skate",
@@ -523,6 +603,22 @@
       "description": "Richmond offers several options for recycling your tree after the holidays. Help return your tree to nature and create new resources. More Information This event is for All Ages. This is an accessible site. This event is free.",
       "category": "Community & festivals",
       "sourceCategories": "Christmas Events Social / Community Event",
+      "price": "Free",
+      "isFree": true
+    },
+    {
+      "id": "1f318ad5639b874d",
+      "city": "Surrey",
+      "title": "New Year Skating at Civic Plaza",
+      "url": "https://www.surrey.ca/news-events/events/new-year-skating-civic-plaza",
+      "dateLabel": "January 2, 2027",
+      "startDate": "2027-01-02",
+      "endDate": "2027-01-02",
+      "time": "11:00am - 9:00pm",
+      "location": "Surrey Civic Plaza, 13450 104 Ave, Surrey, BC",
+      "description": "Bring your skates to enjoy free outdoor skating under the covered ice rink, or rent skates for $5 a pair. Enjoy a bright, festive atmosphere, free activities and live music. Relax and warm up with drinks and snacks for purchase from the on-site cafe. This weekend's highlights Alpine snowboarder game Arcade basketball Mini golf Live DJ on Saturday, January 2 from 5:30-8:00pm Please note: On New Year’s Day (January 1), the tent opens at 12pm and free public skating is from 1-4pm. On January 2, the tent opens at 11am and skating runs from 12-9pm. Visit surrey.ca/plazaskating for holiday and winter break hours.",
+      "category": "Sports & wellness",
+      "sourceCategories": "Whalley and City Centre Civic Plaza Recreation",
       "price": "Free",
       "isFree": true
     },
@@ -1373,6 +1469,22 @@
       "sourceCategories": "Cloverdale Community Art Recreation",
       "price": "Free, drop-in",
       "isFree": true
+    },
+    {
+      "id": "3761b6ea6cfaf0c5",
+      "city": "Surrey",
+      "title": "Banff Centre Mountain Film Festival",
+      "url": "https://www.surrey.ca/news-events/events/banff-centre-mountain-film-festival",
+      "dateLabel": "May 8, 2027",
+      "startDate": "2027-05-08",
+      "endDate": "2027-05-08",
+      "time": "7:00pm - 10:00pm",
+      "location": "Main Stage At Surrey Arts Centre, 13750 88 Avenue, Surrey, BC",
+      "description": "For the first time at Surrey Arts Centre, the Banff Centre Mountain Film Festival World Tour arrives with a spectacular new collection of internationally acclaimed films. Presented by Rab, Banff & Lake Louise Tourism , discover extraordinary stories from the world's wildest places, where adventure, endurance and environmental stewardship take centre stage. Featuring stunning cinematography and inspiring real-life journeys, this celebrated festival is a must-see for outdoor enthusiasts and film lovers alike.",
+      "category": "Community & festivals",
+      "sourceCategories": "",
+      "price": "Children: $19 Adults: $30",
+      "isFree": false
     },
     {
       "id": "6cb48c16d6e9ff4a",
