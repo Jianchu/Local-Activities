@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-17T11:29:38-07:00",
+  "updatedAt": "2026-12-18T11:11:43-07:00",
   "timezone": "America/Vancouver",
   "sources": {
     "Surrey": {
-      "updatedAt": "2026-12-17T11:29:38-07:00",
+      "updatedAt": "2026-12-18T11:11:43-07:00",
       "status": "ok",
-      "count": 99
+      "count": 100
     },
     "Richmond": {
-      "updatedAt": "2026-12-17T11:29:38-07:00",
+      "updatedAt": "2026-12-18T11:11:43-07:00",
       "status": "ok",
       "count": 10
     }
@@ -108,22 +108,6 @@
       "category": "Community & festivals",
       "sourceCategories": "Christmas Events Winter Wonderland",
       "price": "",
-      "isFree": false
-    },
-    {
-      "id": "da243d26e36f861d",
-      "city": "Surrey",
-      "title": "Holiday Spectacular",
-      "url": "https://www.surrey.ca/news-events/events/holiday-spectacular",
-      "dateLabel": "December 17, 2026",
-      "startDate": "2026-12-17",
-      "endDate": "2026-12-17",
-      "time": "7:30pm - 9:30pm",
-      "location": "Bell Performing Arts Centre, 6250 144 St, Surrey, BC",
-      "description": "Produced by Vancouver's Alan Corbishley and Frédérik Robert, this 90-minute holiday spectacular brings together talented musical theatre performers and recording artists for an unforgettable celebration of seasonal favourites. The first half of the show features a mix of timeless Christmas classics and contemporary hits, including We Need a Little Christmas , O Holy Night , and holiday favourites from Stevie Wonder, Elton John and Ed Sheeran. The second half brings even more festive cheer with Mariah Carey's All I Want for Christmas Is You , followed by an interactive holiday sing-along featuring beloved songs such as Let It Snow , Deck the Halls and Have Yourself a Merry Little Christmas . Bring your family and friends, sing along to your favourite holiday tunes, and enjoy an evening filled with music, nostalgia and holiday spirit. Learn more",
-      "category": "Community & festivals",
-      "sourceCategories": "Newton Community-Hosted",
-      "price": "$50-65 (plus fees and taxes)",
       "isFree": false
     },
     {
@@ -751,6 +735,22 @@
       "isFree": true
     },
     {
+      "id": "ce11e161fe4adc6b",
+      "city": "Surrey",
+      "title": "Maker Movie Nights",
+      "url": "https://www.surrey.ca/news-events/events/maker-movie-nights",
+      "dateLabel": "January 18, 2027",
+      "startDate": "2027-01-18",
+      "endDate": "2027-01-18",
+      "time": "7:00pm - 8:45pm",
+      "location": "Clayton Community Centre, 7155 187A Street, Surrey, BC",
+      "description": "Maker Movie Nights presents Lights low, crafts out, movie on! Bring a portable art or craft project and enjoy an ’80s classic in a relaxed, creative setting. With gentle lighting that lets you work while you watch, this is a movie night made for makers. Come for the nostalgia, stay for the making! Date Movie Rating Tickets Link Monday, January 18 The Princess Bride (1987) PG Buy tickets Monday, February 15 The Neverending Story (1984) PG Buy tickets",
+      "category": "Arts & culture",
+      "sourceCategories": "Cloverdale Arts & Culture Community Art",
+      "price": "$12.50",
+      "isFree": false
+    },
+    {
       "id": "e2cb6c58e98609f8",
       "city": "Surrey",
       "title": "Baby SPARK! with Christine Mackenzie",
@@ -1036,6 +1036,22 @@
       "category": "Arts & culture",
       "sourceCategories": "Cloverdale Arts & Culture Children Surrey Civic Theatres",
       "price": "Special Family Day pay-what-you-choose tickets! Get tickets",
+      "isFree": false
+    },
+    {
+      "id": "df128bff6dd15999",
+      "city": "Surrey",
+      "title": "Maker Movie Nights",
+      "url": "https://www.surrey.ca/news-events/events/maker-movie-nights",
+      "dateLabel": "February 15, 2027",
+      "startDate": "2027-02-15",
+      "endDate": "2027-02-15",
+      "time": "7:00pm - 8:45pm",
+      "location": "Clayton Community Centre, 7155 187A Street, Surrey, BC",
+      "description": "Maker Movie Nights presents Lights low, crafts out, movie on! Bring a portable art or craft project and enjoy an ’80s classic in a relaxed, creative setting. With gentle lighting that lets you work while you watch, this is a movie night made for makers. Come for the nostalgia, stay for the making! Date Movie Rating Tickets Link Monday, January 18 The Princess Bride (1987) PG Buy tickets Monday, February 15 The Neverending Story (1984) PG Buy tickets",
+      "category": "Arts & culture",
+      "sourceCategories": "Cloverdale Arts & Culture Community Art",
+      "price": "$12.50",
       "isFree": false
     },
     {
