@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-18T11:11:43-07:00",
+  "updatedAt": "2026-12-19T10:41:24-07:00",
   "timezone": "America/Vancouver",
   "sources": {
     "Surrey": {
-      "updatedAt": "2026-12-18T11:11:43-07:00",
+      "updatedAt": "2026-12-19T10:41:24-07:00",
       "status": "ok",
-      "count": 100
+      "count": 99
     },
     "Richmond": {
-      "updatedAt": "2026-12-18T11:11:43-07:00",
+      "updatedAt": "2026-12-19T10:41:24-07:00",
       "status": "ok",
-      "count": 10
+      "count": 11
     }
   },
   "events": [
@@ -109,70 +109,6 @@
       "sourceCategories": "Christmas Events Winter Wonderland",
       "price": "",
       "isFree": false
-    },
-    {
-      "id": "3ed494e05d8b919e",
-      "city": "Surrey",
-      "title": "Family Movie Nights",
-      "url": "https://www.surrey.ca/news-events/events/family-movie-nights",
-      "dateLabel": "December 18, 2026",
-      "startDate": "2026-12-18",
-      "endDate": "2026-12-18",
-      "time": "6:00pm - 8:00pm",
-      "location": "Clayton Community Centre, 7155 187A Street, Surrey, BC",
-      "description": "Enjoy a free cinematic experience with your loved ones! View family favourites in the Performing Arts Theatre – don’t forget to wear your pyjamas! Movie screening schedule Date Movie Dec. 18 The Muppet Christmas Carol (1992) Jan. 20 Free Willy (1993) Feb. 17 The Iron Giant (1999) Mar. 17 The Secret Garden (1993)",
-      "category": "Arts & culture",
-      "sourceCategories": "Cloverdale Arts & Culture Community Art",
-      "price": "Free",
-      "isFree": true
-    },
-    {
-      "id": "bac0122f81aabb0f",
-      "city": "Surrey",
-      "title": "Iconic Holiday Fun at Civic Plaza",
-      "url": "https://www.surrey.ca/news-events/events/iconic-holiday-fun-civic-plaza",
-      "dateLabel": "December 18, 2026",
-      "startDate": "2026-12-18",
-      "endDate": "2026-12-18",
-      "time": "3:30pm - 8:00pm",
-      "location": "Surrey Civic Plaza, 13450 104 Ave, Surrey, BC",
-      "description": "Bring your skates to enjoy free outdoor skating under the covered ice rink, or rent skates for $5 a pair. Enjoy a bright, festive atmosphere, free activities and live music. Relax and warm up with drinks and snacks for purchase from the on-site cafe. On Friday, enjoy holiday classics with the SFU Christmas Carollers from 3:30-5:30pm and stay to enjoy free popcorn while watching Elf under the tent. Join us Saturday evening for more live music and a visit by a famous holiday grouch. This weekend’s highlights under the tent Friday, December 18, 3:30-8:00pm Live Music: SFU Christmas Carollers Movie Night showing ‘Elf’ (movie starts at 5:30pm) Free popcorn from 3:30-8:00pm. Facepainting Saturday, December 19, 5:30-8:00pm Live music: Acoustic covers of holiday classics by Pat Chessell Photobooth with customizable holiday backgrounds Visit by a famous holiday grouch",
-      "category": "Sports & wellness",
-      "sourceCategories": "Whalley and City Centre Civic Plaza Recreation",
-      "price": "Free",
-      "isFree": true
-    },
-    {
-      "id": "85218a10a3011ad1",
-      "city": "Surrey",
-      "title": "Jack and the Beanstalk",
-      "url": "https://www.surrey.ca/news-events/events/jack-and-beanstalk",
-      "dateLabel": "December 18, 2026",
-      "startDate": "2026-12-18",
-      "endDate": "2026-12-18",
-      "time": "7:30pm - 9:30pm",
-      "location": "Surrey Arts Centre, 13750 88 Ave, Surrey, BC",
-      "description": "Written by Crystal Weltzin Traditional British Panto at it’s rambunctious best! Sparkling, magical, family fun awaits when you join our wacky cast! Come and sing along with toe-tapping music, groan at corny jokes, cheer the good guys and boo the bad in another hilariously funny show with sparkling sets and colourful costumes. A perfect holiday treat for the whole family! Follow Jack Trott and his family as they battle the evil forces in Witt’s End. Can they find enough funds to buy back their farm? How far will they go to save their village from bankruptcy? Silly gags, popular songs and heroes to cheer on make this Pantomime a must see! Learn more",
-      "category": "Community & festivals",
-      "sourceCategories": "Whalley and City Centre Community-Hosted",
-      "price": "$18.75-38.75",
-      "isFree": false
-    },
-    {
-      "id": "5228bc7a63b584dc",
-      "city": "Surrey",
-      "title": "Movie Night at Civic Plaza",
-      "url": "https://www.surrey.ca/news-events/events/movie-night-civic-plaza",
-      "dateLabel": "December 18, 2026",
-      "startDate": "2026-12-18",
-      "endDate": "2026-12-18",
-      "time": "5:30pm - 8:00pm",
-      "location": "Surrey Civic Plaza, 13450 104 Ave, Surrey, BC",
-      "description": "Get cozy under the tent at Civic Plaza and enjoy free popcorn for a special movie night showing “Elf” starting at 5:30pm. Pre-movie activities include classic Christmas carols by the SFU choir and facepainting! Come early and bring your skates to enjoy free outdoor skating under the covered ice rink, or rent skates for $5 a pair. Enjoy facepainting, and a bright, festive atmosphere, free activities and live music. Relax and warm up with drinks and other snacks for purchase from the on-site cafe.",
-      "category": "Sports & wellness",
-      "sourceCategories": "Whalley and City Centre Civic Plaza Recreation",
-      "price": "Free",
-      "isFree": true
     },
     {
       "id": "132384b3616174be",
@@ -716,6 +652,22 @@
       "category": "Nature & outdoors",
       "sourceCategories": "Parks & Environment Youth",
       "price": "Drop-in",
+      "isFree": false
+    },
+    {
+      "id": "bf929af25a22e212",
+      "city": "Richmond",
+      "title": "2027 Steveston Icebreaker 8K & New Balance Kidsrun",
+      "url": "https://www.richmond.ca/culture/calendar/search/Event.aspx?EventID=19208",
+      "dateLabel": "Sunday, Jan 17, 2027",
+      "startDate": "2027-01-17",
+      "endDate": "2027-01-17",
+      "time": "09:30am - 11:00am",
+      "location": "4000 Bayview",
+      "description": "We have a vibrant social media campaign for our event which are being distributed throughout lower mainland. We will update our posting on the Sport Hosting website and use Social Media (Instagram and Facebook) to promote our event.. More Information This event is for All Ages. This is an accessible site. $35 entry fee average",
+      "category": "Sports & wellness",
+      "sourceCategories": "Sports & Recreation Events Fitness & Wellness Event",
+      "price": "",
       "isFree": false
     },
     {
