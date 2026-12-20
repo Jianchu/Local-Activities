@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-19T10:41:24-07:00",
+  "updatedAt": "2026-12-20T10:50:02-07:00",
   "timezone": "America/Vancouver",
   "sources": {
     "Surrey": {
-      "updatedAt": "2026-12-19T10:41:24-07:00",
+      "updatedAt": "2026-12-20T10:50:02-07:00",
       "status": "ok",
-      "count": 99
+      "count": 93
     },
     "Richmond": {
-      "updatedAt": "2026-12-19T10:41:24-07:00",
+      "updatedAt": "2026-12-20T10:50:02-07:00",
       "status": "ok",
-      "count": 11
+      "count": 10
     }
   },
   "events": [
@@ -43,22 +43,6 @@
       "description": "For his first solo exhibition in Canada, Lam Tung Pang presents a multifaceted body of work that spans the three-and-a-half years since his move from Hong Kong to Richmond. Since relocating, Lam has been developing a new visual vernacular that reflects the deconstruction and reconstruction of his own sense of self. Rooted in the intimate realities of leaving home and beginning again, his work speaks to the broader human experience of migration and belonging across today’s shifting global landscape. With a practice that has spanned Hong Kong, London, Beijing, and Vancouver, Lam is part of a global movement of artists navigating transnational lives. More Information This event is for All Ages. This is an accessible site. This event is free.",
       "category": "Arts & culture",
       "sourceCategories": "Gallery & Museum RAG Exhibit",
-      "price": "Free",
-      "isFree": true
-    },
-    {
-      "id": "59ce0c5e40fa2eb1",
-      "city": "Richmond",
-      "title": "Pepe Hidalgo: See the Unseen, Hear the Unspoken – Exhibition & Final Viewing",
-      "url": "https://www.richmond.ca/culture/calendar/search/Event.aspx?EventID=19204",
-      "dateLabel": "Saturday, Nov 14, 2026 - Saturday, Dec 19, 2026",
-      "startDate": "2026-11-14",
-      "endDate": "2026-12-19",
-      "time": "Check website",
-      "location": "Location not published — check event link",
-      "description": "Discover the works of Spanish-born, Vancouver-based artist Pepe Hidalgo at Capulet Art Gallery in Richmond, BC. See the Unseen, Hear the Unspoken is a solo exhibition exploring figures, memory, imagined spaces, history and mythology through Pepe Hidalgo's paintings. Join us on the final day, December 19 from 2:00 to 6:00pm, for a special Final Viewing & Collector Afternoon. Enjoy a final opportunity to experience the exhibition, discover the artist's work and connect with art. More Information This event is for All Ages. This is an accessible site. This event is free.",
-      "category": "Arts & culture",
-      "sourceCategories": "Gallery & Museum Art",
       "price": "Free",
       "isFree": true
     },
@@ -108,102 +92,6 @@
       "category": "Community & festivals",
       "sourceCategories": "Christmas Events Winter Wonderland",
       "price": "",
-      "isFree": false
-    },
-    {
-      "id": "132384b3616174be",
-      "city": "Surrey",
-      "title": "Cloverdale Volleyball Tournament",
-      "url": "https://www.surrey.ca/news-events/events/cloverdale-volleyball-tournament",
-      "dateLabel": "December 19, 2026 - December 21, 2026",
-      "startDate": "2026-12-19",
-      "endDate": "2026-12-21",
-      "time": "Time not published — check event link",
-      "location": "Cloverdale Recreation Centre, 6188 - 176th Street, Surrey, BC",
-      "description": "Join Cloverdale's fifth annual volleyball tournament for a weekend of competitive play. Teams will compete in full-court 6 vs. 6 matches, with a guaranteed minimum of five games over the two-day tournament. The tournament is open to participants ages 19 and older. Tournament format Full-court 6 vs. 6 volleyball Minimum of two players of the opposite gender on the court at all times Female libero rule option in effect Minimum of five games per team over two days Tier 2 7:00am–12:00pm Course ID: 00521635 Register here Tier 1 12:00pm–5:00pm Course ID: 00521639 Register here Registration Register as a team, with one team captain completing the registration. Maximum of 12 players per team roster Team roster must be submitted at the start of the tournament Register using the appropriate course ID for your preferred tier",
-      "category": "Sports & wellness",
-      "sourceCategories": "Cloverdale Recreation",
-      "price": "$200 per team",
-      "isFree": false
-    },
-    {
-      "id": "86a83c43227b3cab",
-      "city": "Surrey",
-      "title": "Final Exhibition with James Groening",
-      "url": "https://www.surrey.ca/news-events/events/final-exhibition-james-groening",
-      "dateLabel": "December 19, 2026",
-      "startDate": "2026-12-19",
-      "endDate": "2026-12-19",
-      "time": "12:00pm - 4:00pm",
-      "location": "Totest Aleng: Indigenous Learning House, 13723 Crescent Road, Surrey, BC",
-      "description": "Goodbye Blue Sky Celebrate the culmination of James Groening artist residency at Totest Aleng. Featuring Woodland-style paintings, carvings, and contemporary works, this exhibition showcases James’s journey of artistic growth through a Cree lens while learning and engaging with Coast Salish carving traditions. The works on display reflect the progression of his skills, knowledge, and carving practice throughout the residency, highlighting the mentorship, cultural exchange, and creative exploration that shaped his experience. Join us to view the finished works and learn more about the stories, teachings, and connections behind them.",
-      "category": "Arts & culture",
-      "sourceCategories": "South Surrey Arts & Culture Heritage Totest Aleng",
-      "price": "Free",
-      "isFree": true
-    },
-    {
-      "id": "722b0b22329e8511",
-      "city": "Surrey",
-      "title": "Iconic Holiday Fun at Civic Plaza",
-      "url": "https://www.surrey.ca/news-events/events/iconic-holiday-fun-civic-plaza",
-      "dateLabel": "December 19, 2026",
-      "startDate": "2026-12-19",
-      "endDate": "2026-12-19",
-      "time": "5:30pm - 8:00pm",
-      "location": "Surrey Civic Plaza, 13450 104 Ave, Surrey, BC",
-      "description": "Bring your skates to enjoy free outdoor skating under the covered ice rink, or rent skates for $5 a pair. Enjoy a bright, festive atmosphere, free activities and live music. Relax and warm up with drinks and snacks for purchase from the on-site cafe. On Friday, enjoy holiday classics with the SFU Christmas Carollers from 3:30-5:30pm and stay to enjoy free popcorn while watching Elf under the tent. Join us Saturday evening for more live music and a visit by a famous holiday grouch. This weekend’s highlights under the tent Friday, December 18, 3:30-8:00pm Live Music: SFU Christmas Carollers Movie Night showing ‘Elf’ (movie starts at 5:30pm) Free popcorn from 3:30-8:00pm. Facepainting Saturday, December 19, 5:30-8:00pm Live music: Acoustic covers of holiday classics by Pat Chessell Photobooth with customizable holiday backgrounds Visit by a famous holiday grouch",
-      "category": "Sports & wellness",
-      "sourceCategories": "Whalley and City Centre Civic Plaza Recreation",
-      "price": "Free",
-      "isFree": true
-    },
-    {
-      "id": "39075f39e92b45f1",
-      "city": "Surrey",
-      "title": "Let's Celebrate",
-      "url": "https://www.surrey.ca/news-events/events/lets-celebrate",
-      "dateLabel": "December 19, 2026",
-      "startDate": "2026-12-19",
-      "endDate": "2026-12-19",
-      "time": "12:00pm - 4:30pm",
-      "location": "Historic Stewart Farm, 13723 Crescent Road, Surrey, BC",
-      "description": "Let the festivities begin! With the big day just one week away, the countdown is on and the party has begun. Join us for games, cookies, crafts and that all-round cozy Christmas feeling. Tour & Explore: Walk through the beautifully decorated farmhouse and take on a Victorian Christmas Scavenger Hunt. Play some old-fashioned parlour games too! Kitchen Treats & Demos: See a live chestnut roasting demonstration, taste a mini cookie and learn to make popcorn strings and decorative pomanders. Holiday Crafting: Head to Stewart Hall to create your own Christmas cracker, gift tags, or cards. Festive Extras: Sip a coffee or tea and check out the gift shop in the Welcome Centre. Finish your visit with the holiday photo opp in the barn. Additional holiday dates Can't make Let's Celebrate? The Christmas events at Historic Stewart Farm are bountiful! Mark your calendar for: Deck the Halls | December 5 & 6 from 12-4:30pm Victorian Christmas Evening | December 5 from 4-7pm Spectral Stories: A Christmas Carol | December 11 from Time: 6:30-7:30pm & 8-9pm | Registration required | $29.50/ person | 19+ Homemade Holidays | December 12 & 13 from 12-4:30pm",
-      "category": "Arts & culture",
-      "sourceCategories": "South Surrey Arts & Culture Heritage Stewart Farm",
-      "price": "Free",
-      "isFree": true
-    },
-    {
-      "id": "64be6639c8e40e06",
-      "city": "Surrey",
-      "title": "The Gingerbread Men: A Holiday Cabaret",
-      "url": "https://www.surrey.ca/news-events/events/gingerbread-men-holiday-cabaret",
-      "dateLabel": "December 19, 2026",
-      "startDate": "2026-12-19",
-      "endDate": "2026-12-19",
-      "time": "2:00pm - 4:00pm",
-      "location": "Main Stage At Surrey Arts Centre; 13750 88 Avenue, Surrey BC",
-      "description": "“If there were multiple Michael Bublés, you might have something like The Gingerbread Men” — The Georgia Straight Enjoy a nostalgic 1950s Christmas with The Gingerbread Men —where it feels like you’re stepping back in time into a live Bing Crosby Christmas Special. With debonair charm, velvet jackets, and timeless holiday harmonies, The Gingerbread Men come together in a heartwarming, vintage-style celebration that whisks audiences back to the Golden Age of Christmas, just like the ones you used to know. With a repertoire spanning doo-wop, jazz, Broadway, holiday standards, and a cappella, The Gingerbread Men expertly deliver the songs you know and love—over 30 timeless classics like “White Christmas,” “Happy Holidays,” and “Carol of the Bells.” Nostalgic, sentimental, and served with a side of ham and cheese, these charming crooners create a cozy, joy-filled atmosphere that wraps the audience in warmth and holiday cheer. Don’t miss the show that’s sure to become your new Christmas tradition! Get tickets About The Gingerbread Men Hailing from Vancouver and now in their 14th season, The Gingerbread Men are a charming quartet that wraps audiences in the warmth and nostalgia of Christmases past. Established in 2012 during the Arts Club’s production of White Christmas , the men infuse every show with heartfelt nostalgia, witty banter. Whether you're a first-timer or a seasoned fan, The Gingerbread Men are sure to gingersnap you into the Christmas spirit! Jeffrey Victor Co-founder of The Gingerbread Men, Jeffrey has performed on some of the world’s most iconic stages, including Broadway, Radio City Music Hall, Carnegie Hall, and Shakespeare’s Globe. Vancouver audiences may remember him as Marius in Les Misérables and in four seasons as the Bing Crosby role in Irving Berlin’s White Christmas at the Stanley Theatre. Brennan Cuff Originally from Saskatoon, Brennan holds a master’s in Musical Theatre from the Royal Scottish Conservatoire and a Theatre Arts diploma from MacEwan University. A versatile performer, he has worked with the Arts Club, Vancouver Playhouse, Charlottetown Festival, and performed internationally in London’s West End and the Edinburgh Fringe. Brandyn Eddy A seasoned performer, Brandyn has graced BC stages for over 20 years with companies like The Arts Club, Gateway Theatre, TUTS, and more. His screen credits include work with Bravo, Netflix, CW, NBC, and Disney. Brandyn brings his signature energy and love of performance to every show. Jonathan Winsby A veteran of many stages across Canada and a few in the US, North Delta born and raised Jonathan is delighted to perform at the Surrey Arts Centre. Some favourite performance credits include a stint on Broadway with Jesus Christ Superstar , three seasons at the Stratford Shakespeare Festival, and numerous productions with Vancouver’s Arts Club Theatre Company, including the 2018 touring production of Onegin.",
-      "category": "Arts & culture",
-      "sourceCategories": "Whalley and City Centre Arts & Culture Surrey Civic Theatres",
-      "price": "Tickets: Zone A: $69 Zone B: $59 Zone C: $49",
-      "isFree": false
-    },
-    {
-      "id": "0b73acdd1f3ea9e0",
-      "city": "Surrey",
-      "title": "The Gingerbread Men: A Holiday Cabaret",
-      "url": "https://www.surrey.ca/news-events/events/gingerbread-men-holiday-cabaret",
-      "dateLabel": "December 19, 2026",
-      "startDate": "2026-12-19",
-      "endDate": "2026-12-19",
-      "time": "7:30pm - 9:30pm",
-      "location": "Main Stage At Surrey Arts Centre; 13750 88 Avenue, Surrey BC",
-      "description": "“If there were multiple Michael Bublés, you might have something like The Gingerbread Men” — The Georgia Straight Enjoy a nostalgic 1950s Christmas with The Gingerbread Men —where it feels like you’re stepping back in time into a live Bing Crosby Christmas Special. With debonair charm, velvet jackets, and timeless holiday harmonies, The Gingerbread Men come together in a heartwarming, vintage-style celebration that whisks audiences back to the Golden Age of Christmas, just like the ones you used to know. With a repertoire spanning doo-wop, jazz, Broadway, holiday standards, and a cappella, The Gingerbread Men expertly deliver the songs you know and love—over 30 timeless classics like “White Christmas,” “Happy Holidays,” and “Carol of the Bells.” Nostalgic, sentimental, and served with a side of ham and cheese, these charming crooners create a cozy, joy-filled atmosphere that wraps the audience in warmth and holiday cheer. Don’t miss the show that’s sure to become your new Christmas tradition! Get tickets About The Gingerbread Men Hailing from Vancouver and now in their 14th season, The Gingerbread Men are a charming quartet that wraps audiences in the warmth and nostalgia of Christmases past. Established in 2012 during the Arts Club’s production of White Christmas , the men infuse every show with heartfelt nostalgia, witty banter. Whether you're a first-timer or a seasoned fan, The Gingerbread Men are sure to gingersnap you into the Christmas spirit! Jeffrey Victor Co-founder of The Gingerbread Men, Jeffrey has performed on some of the world’s most iconic stages, including Broadway, Radio City Music Hall, Carnegie Hall, and Shakespeare’s Globe. Vancouver audiences may remember him as Marius in Les Misérables and in four seasons as the Bing Crosby role in Irving Berlin’s White Christmas at the Stanley Theatre. Brennan Cuff Originally from Saskatoon, Brennan holds a master’s in Musical Theatre from the Royal Scottish Conservatoire and a Theatre Arts diploma from MacEwan University. A versatile performer, he has worked with the Arts Club, Vancouver Playhouse, Charlottetown Festival, and performed internationally in London’s West End and the Edinburgh Fringe. Brandyn Eddy A seasoned performer, Brandyn has graced BC stages for over 20 years with companies like The Arts Club, Gateway Theatre, TUTS, and more. His screen credits include work with Bravo, Netflix, CW, NBC, and Disney. Brandyn brings his signature energy and love of performance to every show. Jonathan Winsby A veteran of many stages across Canada and a few in the US, North Delta born and raised Jonathan is delighted to perform at the Surrey Arts Centre. Some favourite performance credits include a stint on Broadway with Jesus Christ Superstar , three seasons at the Stratford Shakespeare Festival, and numerous productions with Vancouver’s Arts Club Theatre Company, including the 2018 touring production of Onegin.",
-      "category": "Arts & culture",
-      "sourceCategories": "Whalley and City Centre Arts & Culture Surrey Civic Theatres",
-      "price": "Tickets: Zone A: $69 Zone B: $59 Zone C: $49",
       "isFree": false
     },
     {
